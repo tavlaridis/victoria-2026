@@ -22,6 +22,19 @@ export function runChecks({ n26, o22, stateIdx, lc, districts, outDir }) {
   }
   check('2026: booth/EVC/postal/absent/other rows sum to each district total (88 districts)', !bad1.length, bad1.slice(0, 5).join('; '));
 
+  // 1b. Candidate identity: every 2CP/3CP candidate must be a first-preference candidate with the same party,
+  //     and no first-preference candidate name may contain a stray party-like fragment (VEC hyphen-split bug).
+  const badId = [];
+  for (const d of Object.values(n26.districts)) {
+    for (const c of d.ncp.candidates ?? []) {
+      const p = d.candidates.find((x) => x.name === c.name);
+      if (!p) badId.push(`${d.slug}: ${c.name} is in the 2CP but not in first preferences`);
+      else if (p.code !== c.code) badId.push(`${d.slug}: ${c.name} is ${p.code} in first preferences but ${c.code} in the 2CP`);
+    }
+    for (const x of d.candidates) if (!x.name.includes(',')) if (!/^[A-Z' -]+$/.test(x.name)) badId.push(`${d.slug}: odd name "${x.name}"`);
+  }
+  check('2026: candidate names and parties agree between first-preference and 2CP tables', !badId.length, badId.slice(0, 6).join('; '));
+
   // 2. 2026 district -> state. Strict once every seat is declared; until then the VEC state page reflects recheck progress.
   const sumTot = Object.values(n26.districts).reduce((a, d) => a + d.total, 0);
   const sumFormal = Object.values(n26.districts).reduce((a, d) => a + d.formal, 0);

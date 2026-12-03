@@ -6,6 +6,12 @@
   "detail": ""
  },
  {
+  "name": "2026: candidate names and parties agree between first-preference and 2CP tables",
+  "ok": true,
+  "severity": "error",
+  "detail": ""
+ },
+ {
   "name": "2026: district totals sum to the VEC statewide totals",
   "ok": false,
   "severity": "warn",

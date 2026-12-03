@@ -134,3 +134,12 @@ A running log. Newest items at the bottom of each section.
   upper-house summary. VS has its own colour (#8B3A8F, validated against ALP/LIB/GRN/ONP). In the lower house VS is a party in its own right: its own booth/district/statewide primary and swing, a metric in the map selector, and a candidate in the "largest swing" view.
 - Cross-year LC party matching (`lcKey`) handles renames: Family First (Victoria), Libertarian / Liberal Democrats,
   Shooters Fishers & Farmers, Sustainable Australia, Legalise Cannabis. Anything else unmatched is shown as "new".
+
+## Bug: hyphenated surnames lost their party (fixed 2026-12-03)
+
+The VEC's 2026 first-preference page splits a hyphenated surname across the candidate and party cells
+(name "MATTHEWS", party "WARD, Kathleen" for MATTHEWS-WARD, Kathleen), which dropped the party. It affected 12 districts
+(Broadmeadows, Bundoora, Clarinda, Eureka, Gippsland South, Melton, Ovens Valley, Richmond, Ripon, Sandringham, Shepparton,
+Sunbury) and classed those candidates as independents or others in first-preference swings, tables and booth leaders.
+`la-2026.mjs` now repairs these columns from the VEC candidate list (`candidates_2026.xls`) and the 2CP table, and a build
+check fails if a 2CP candidate's name or party differs from their first-preference entry.

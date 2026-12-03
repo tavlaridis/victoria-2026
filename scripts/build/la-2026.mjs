@@ -4,6 +4,7 @@ import path from 'node:path';
 import { parseByVotingCentre, parseSummary } from '../lib/vec-html.mjs';
 import { readWorkbook, sheetRows } from '../lib/xlsx.mjs';
 import { partyCode } from '../lib/parties.mjs';
+import { slugify } from '../lib/normalise.mjs';
 
 const ROOT = 'data/raw/2026/vec_html';
 const THREE_CP = { ivanhoe: 'data/raw/2026/vec_files/3cp_ivanhoe_2026.xlsx', williamstown: 'data/raw/2026/vec_files/3cp_williamstown_2026.xlsx' };
@@ -46,17 +47,59 @@ function load3cp(file) {
   };
 }
 
+/**
+ * The VEC's 2026 first-preference page splits a hyphenated surname across the name and party cells
+ * (e.g. name "MATTHEWS", party "WARD, Kathleen" for MATTHEWS-WARD, Kathleen) and loses the party.
+ * Repair those columns from the VEC candidate list (full name + registered party) and the 2CP page.
+ */
+const SPLIT = /^[A-Z][A-Z'’ -]*,\s/;
+function loadRoster() {
+  const rows = sheetRows(readWorkbook('data/raw/2026/vec_files/candidates_2026.xls'));
+  const roster = new Map();
+  let slug = null;
+  for (const r of rows) {
+    const a = String(r[0] ?? '').trim();
+    if (/ District$/.test(a)) { slug = slugify(a); roster.set(slug, []); continue; }
+    if (!slug || !a || /^Candidates$|^\(/.test(a)) continue;
+    roster.get(slug).push({ name: a, rpp: String(r[4] ?? '').trim() });
+  }
+  return roster;
+}
+const rppToParty = (rpp) =>
+  /labor/i.test(rpp) ? 'Australian Labor Party' : /^liberal party/i.test(rpp) ? 'Liberal' : /national/i.test(rpp) ? 'The Nationals' : /greens/i.test(rpp) ? 'The Greens' : rpp;
+
+function repairSplitColumns(tbl, slug, roster, ncpCands) {
+  for (const c of tbl.columns) {
+    if (c.kind !== 'candidate' || !SPLIT.test(c.party)) continue;
+    const options = [`${c.name}-${c.party}`, `${c.name} ${c.party}`];
+    const hit = (roster.get(slug) ?? []).find((r) => options.includes(r.name));
+    const name = hit?.name ?? options[0];
+    const fromNcp = ncpCands?.find((n) => n.name === name)?.party;
+    c.name = name;
+    c.party = fromNcp ?? rppToParty(hit?.rpp ?? '');
+    c.repaired = true;
+  }
+}
+
 export function load2026() {
+  const roster = loadRoster();
   const out = {};
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, '_manifest.json'), 'utf8'));
   for (const slug of fs.readdirSync(ROOT).filter((d) => !d.startsWith('_'))) {
     const dir = path.join(ROOT, slug);
     const sum = parseSummary(fs.readFileSync(path.join(dir, 'summary.html'), 'utf8'));
-    const prim = tableToResults(parseByVotingCentre(fs.readFileSync(path.join(dir, 'primary_by_vc.html'), 'utf8')));
+    const primTbl = parseByVotingCentre(fs.readFileSync(path.join(dir, 'primary_by_vc.html'), 'utf8'));
     let ncp = { kind: 'none', note: null };
     const ncpFile = path.join(dir, 'ncp_by_vc.html');
+    let ncpTbl = null;
     if (fs.existsSync(ncpFile)) {
-      const t = tableToResults(parseByVotingCentre(fs.readFileSync(ncpFile, 'utf8')));
+      ncpTbl = parseByVotingCentre(fs.readFileSync(ncpFile, 'utf8'));
+      repairSplitColumns(ncpTbl, slug, roster, null);
+    }
+    repairSplitColumns(primTbl, slug, roster, ncpTbl?.columns.filter((c) => c.kind === 'candidate'));
+    const prim = tableToResults(primTbl);
+    if (ncpTbl) {
+      const t = tableToResults(ncpTbl);
       ncp = { kind: '2cp', candidates: t.candidates.map((c, i) => ({ ...c, votes: t.grand.votes[i] })), rows: t.rows, grand: t.grand };
     } else if (THREE_CP[slug]) {
       ncp = load3cp(THREE_CP[slug]);
