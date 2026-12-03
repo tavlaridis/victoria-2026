@@ -4,12 +4,12 @@
   import SeatBars from '#lib/components/SeatBars.svelte';
   import Dumbbell from '#lib/components/Dumbbell.svelte';
   import Beeswarm from '#lib/components/Beeswarm.svelte';
-  import { COLORS, LONG_LABELS, METRICS, label } from '#lib/parties.js';
+  import { COLORS, LONG_LABELS, PARTY_METRICS, label } from '#lib/parties.js';
   import { int, pct, pts, tppWords } from '#lib/format.js';
 
   let { data } = $props();
   const s = $derived(data.state);
-  const order = ['ALP', 'COAL', 'LIB', 'NAT', 'GRN', 'ONP', 'IND', 'OTH'];
+  const order = ['ALP', 'COAL', 'LIB', 'NAT', 'GRN', 'VS', 'ONP', 'IND', 'OTH'];
   const prim = $derived(order.map((k) => ({ k, a: s.primaries.y2022.pct[k], b: s.primaries.y2026.pct[k] })).sort((x, y) => y.b - x.b));
   const tppSeats = $derived(s.districts.filter((d) => d.tpp));
   const medTpp = $derived(median(tppSeats, (d) => d.tpp.swing));
@@ -73,7 +73,7 @@
   <label class="small">Metric
     <select bind:value={metric}>
       <option value="2pp">2PP (Labor v Coalition)</option>
-      {#each METRICS.filter((m) => m !== '2pp') as m}<option value={m}>{LONG_LABELS[m]} primary</option>{/each}
+      {#each PARTY_METRICS as m}<option value={m}>{LONG_LABELS[m]} primary</option>{/each}
     </select>
   </label>
   <Beeswarm

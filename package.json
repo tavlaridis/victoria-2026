@@ -11,7 +11,8 @@
     "site:data": "node scripts/site/copy-data.mjs",
     "dev": "npm run site:data && vite dev",
     "build": "npm run site:data && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "fetch:lc": "node scripts/fetch/fetch-vec-lc.mjs"
   },
   "keywords": [],
   "author": "",

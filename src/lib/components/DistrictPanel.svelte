@@ -7,8 +7,8 @@
   /** @type {{ d: any, metric: string, onbooth?: (id: string) => void, headingLevel?: number }} */
   let { d, metric, onbooth = null } = $props();
 
-  const GROUP_ROWS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'ONP', 'IND', 'OTH'];
-  const partyMetric = $derived(metric === '2pp' ? 'COAL' : metric);
+  const GROUP_ROWS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'VS', 'ONP', 'IND', 'OTH'];
+  const partyMetric = $derived(metric === '2pp' || metric === 'top' ? 'COAL' : metric);
   const sorter = new Sorter('formal', -1);
   const boothVal = (b, k) =>
     k === 'label' ? b.label : k === 'type' ? b.type : k === 'formal' ? b.formal : k === 'tpp26' ? b.tpp26 : k === 'tppSwing' ? b.tpp_swing : k === 'p26' ? b.prim26?.[partyMetric] : k === 'pSwing' ? b.swing?.[partyMetric] : k === 'method' ? b.match_method : null;

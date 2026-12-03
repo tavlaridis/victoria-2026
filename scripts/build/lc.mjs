@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { readWorkbook, sheetRows } from '../lib/xlsx.mjs';
 import { regionSlug } from '../lib/normalise.mjs';
+import { tables, decode, num, parseSummary } from '../lib/vec-html.mjs';
 
 export const REGIONS = [
   'Eastern Victoria', 'North-Eastern Metropolitan', 'Northern Metropolitan', 'Northern Victoria',
@@ -17,9 +18,46 @@ export function lcPartyCode(p) {
   if (/^liberal$/i.test(s)) return 'LIB';
   if (/national/i.test(s)) return 'NAT';
   if (/greens/i.test(s)) return 'GRN';
+  if (/victorian socialists/i.test(s)) return 'VS';
   if (/one nation/i.test(s)) return 'ONP';
   if (!s || /^(independent|ungrouped)$/i.test(s)) return 'IND';
   return 'OTH';
+}
+
+/** Stable cross-year key for a group: major parties by code, others by lower-cased name. */
+export function lcKey(party, code) {
+  if (['ALP', 'GRN', 'ONP', 'VS', 'COAL', 'LIB', 'NAT'].includes(code)) return code;
+  const n = String(party ?? '').toLowerCase().replace(/&/g, 'and');
+  // Parties that were renamed between 2022 and 2026
+  if (/libertarian|liberal democrats/.test(n)) return 'libertarian';
+  if (/shooters/.test(n)) return 'shooters fishers farmers';
+  if (/family first/.test(n)) return 'family first';
+  if (/sustainable australia/.test(n)) return 'sustainable australia';
+  if (/legalise cannabis/.test(n)) return 'legalise cannabis';
+  return n.replace(/[^a-z0-9 ]+/g, ' ').replace(/\b(the|party|victoria|victorian|vic)\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/** 2026: provisional first preferences by group from a VEC region summary page. */
+function loadRegionHtml(region) {
+  const slug = regionSlug(region);
+  const file = `data/raw/2026/lc_html/${slug}/summary.html`;
+  if (!fs.existsSync(file)) return null;
+  const html = fs.readFileSync(file, 'utf8');
+  const sum = parseSummary(html);
+  const tbl = tables(html).find((t) => t.head.some((r) => r.some((c) => /Group Name/i.test(c))));
+  if (!tbl) throw new Error(`${file}: no first-preference table`);
+  const groups = tbl.body.map((r) => {
+    const [letter, name, atl, btl, total, , quota] = r.map(decode);
+    const ungrouped = !letter;
+    return {
+      letter: ungrouped ? 'UG' : letter,
+      party: ungrouped ? 'Ungrouped' : name,
+      name: ungrouped ? name : undefined,
+      atl: num(atl), btl: num(btl), total: num(total), vec_quotas: quota ? num(quota) : null
+    };
+  });
+  const manifest = JSON.parse(fs.readFileSync('data/raw/2026/lc_html/_manifest.json', 'utf8'));
+  return { sum, groups, fetched_at: manifest.fetched_at };
 }
 
 function votesReceived(file) {
@@ -92,7 +130,7 @@ function distribution(file) {
 export function loadRegion(year, region) {
   const base = `data/raw/${year}/lc/${region} Region`;
   const vrF = `${base}-Votes Received.xls`, dopF = `${base}-Distribution of Preferences.xls`;
-  if (!fs.existsSync(vrF)) return null;
+  if (!fs.existsSync(vrF)) return year === 2026 ? provisionalRegion(region) : null;
   const vr = votesReceived(vrF);
   const dop = fs.existsSync(dopF) ? distribution(dopF) : null;
   // The VEC file store reuses file names across elections: refuse a file from the wrong year.
@@ -127,11 +165,39 @@ export function loadRegion(year, region) {
     dop_formal: dop?.formal ?? null,
     printed: dop?.printed ?? null,
     groups: vr.groups
-      .map((g) => ({ letter: g.letter, party: g.party || (g.name ? g.name : 'Independent'), code: g.code, atl: g.atl, btl: g.btl, votes: g.total, pct: +((100 * g.total) / formal).toFixed(2), quotas: +(g.total / quota).toFixed(2), candidates: g.candidates }))
+      .map((g) => ({ letter: g.letter, party: g.party || (g.name ? g.name : 'Independent'), code: g.code, key: lcKey(g.party || g.name, g.code), atl: g.atl, btl: g.btl, votes: g.total, pct: +((100 * g.total) / formal).toFixed(2), quotas: +(g.total / quota).toFixed(2), candidates: g.candidates }))
       .sort((a, b) => b.votes - a.votes),
     elected,
     steps,
     distribution_status: dop ? 'complete' : 'pending'
+  };
+}
+
+/** 2026 region built from the VEC's provisional region page (no count sheets yet). */
+function provisionalRegion(region) {
+  const h = loadRegionHtml(region);
+  if (!h) return null;
+  const formal = h.sum.formal;
+  const quota = Math.floor(formal / 6) + 1;
+  const groups = h.groups
+    .map((g) => {
+      const name = g.name ?? g.party;
+      const code = lcPartyCode(name);
+      return {
+        letter: g.letter, party: name, code, key: lcKey(name, code), atl: g.atl, btl: g.btl, votes: g.total,
+        pct: +((100 * g.total) / formal).toFixed(2), quotas: +(g.total / quota).toFixed(2), vec_quotas: g.vec_quotas,
+        candidates: g.name ? [{ name: g.name, votes: g.total }] : []
+      };
+    })
+    .sort((a, b) => b.votes - a.votes);
+  return {
+    year: 2026, provisional: true, region: `${region} Region`,
+    formal, informal: h.sum.informal, total: h.sum.total, enrolment: h.sum.enrolment,
+    counted_pct_of_enrolment: +((100 * h.sum.total) / h.sum.enrolment).toFixed(1),
+    last_updated: h.sum.last_updated, fetched_at: h.fetched_at,
+    atl: groups.reduce((a, g) => a + g.atl, 0), btl: groups.reduce((a, g) => a + g.btl, 0),
+    quota, quota_vec: null, dop_formal: null, printed: null,
+    groups, elected: [], steps: null, distribution_status: 'pending'
   };
 }
 

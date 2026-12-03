@@ -35,6 +35,15 @@ function coalShare(ncpCands, votes) {
   const t = votes[ai] + votes[ci];
   return t ? (100 * votes[ci]) / t : null;
 }
+/** Parties considered for "leader" and "largest swing to any party" (COAL excluded: it double-counts LIB + NAT). */
+const TOP_KEYS = ['ALP', 'LIB', 'NAT', 'GRN', 'VS', 'ONP', 'IND', 'OTH'];
+const leaderOf = (sh) => (sh ? TOP_KEYS.reduce((b, k) => (sh[k] > sh[b] ? k : b), TOP_KEYS[0]) : null);
+/** Largest positive swing to any party, or null. */
+const topSwing = (sw) => {
+  if (!sw) return null;
+  const k = TOP_KEYS.filter((x) => sw[x] != null).reduce((b, x) => (b == null || sw[x] > sw[b] ? x : b), null);
+  return k && sw[k] > 0 ? { code: k, swing: +sw[k].toFixed(1) } : null;
+};
 const isClassic = (cands) => cands?.length === 2 && cands.some((c) => c.code === 'ALP') && cands.some((c) => isCoalition(c.code));
 
 console.time('build');
@@ -135,6 +144,7 @@ for (const slug of Object.keys(n26.districts).sort()) {
       venue: v?.venue ?? null, address: v ? `${v.line1}, ${v.suburb}` : null,
       coord, precision: v?.loc?.precision ?? 'unlocated',
       formal, informal: row.informal, total: row.total,
+      leader26: leaderOf(p26), top: topSwing(sw),
       prim26: roundObj(p26), prim22: roundObj(p22), swing: roundObj(sw),
       tpp26: r1(t26), tpp22: r1(t22), tpp_swing: r1(tswing), tpp_flag: tflag,
       match_method: mm.method, match22: mm.method === 'district_early' ? '2022 early votes in district' : mm.label22, match_flag: mm.flag || null
@@ -144,7 +154,8 @@ for (const slug of Object.keys(n26.districts).sort()) {
     if (coord) {
       if (!pointInGeom(coord, geo.districtsFull.get(slug))) outsideDistrict.push({ slug, label: row.label, type: row.type });
       // Compact keys (documented in docs/data-dictionary.md). Nulls are dropped to keep the file small.
-      const props = { id, d: slug, n: row.label, sb: v?.suburb ?? '', e: row.type === 'evc' ? 1 : 0, v: formal, m: mm.method, ap: /approx/.test(booth.precision) ? 1 : 0, t: booth.tpp_swing, t6: booth.tpp26 };
+      const props = { id, d: slug, n: row.label, sb: v?.suburb ?? '', e: row.type === 'evc' ? 1 : 0, v: formal, m: mm.method, ap: /approx/.test(booth.precision) ? 1 : 0, t: booth.tpp_swing, t6: booth.tpp26, w: booth.leader26 };
+      if (booth.top) { props.tc = booth.top.code; props.ts = booth.top.swing; }
       for (const k of GROUPS) {
         props['p' + k] = booth.prim26?.[k] ?? null;
         props['s' + k] = booth.swing?.[k] ?? null;
@@ -184,7 +195,7 @@ for (const slug of Object.keys(n26.districts).sort()) {
     held22: held?.code ?? null, change, margin,
     ncp: d.ncp.kind === '2cp' ? d.ncp.candidates.map((c) => c.code).join('v') : d.ncp.kind,
     tpp: district.tpp.available ? { coal26: district.tpp.coal26, swing: district.tpp.swing } : null,
-    prim26: roundObj(prim26), swing: roundObj(pswing), formal: d.formal, byelection: !!by
+    prim26: roundObj(prim26), swing: roundObj(pswing), top: topSwing(pswing), top26: leaderOf(prim26), formal: d.formal, byelection: !!by
   });
 }
 
@@ -222,7 +233,17 @@ const state = {
   districts: districtIndex,
   changed: districtIndex.filter((x) => x.change).map((x) => ({ slug: x.slug, name: x.name, from: x.held22, to: x.leader, basis: x.leader_basis })),
   geocoding: locStats,
-  lc: lc.map((r) => ({ slug: r.slug, name: r.name, has2026: !!r.y2026, elected2022: r.y2022?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [], elected2026: r.y2026?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [] }))
+  lc: lc.map((r) => ({
+    slug: r.slug, name: r.name, has2026: !!r.y2026, provisional2026: !!r.y2026?.provisional,
+    counted_pct_of_enrolment: r.y2026?.counted_pct_of_enrolment ?? null, last_updated: r.y2026?.last_updated ?? null,
+    elected2022: r.y2022?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [],
+    elected2026: r.y2026?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [],
+    // Greens and Victorian Socialists first preferences, 2026 v 2022
+    minor: Object.fromEntries(['GRN', 'VS'].map((k) => {
+      const pick = (y) => { const g = y?.groups.find((x) => x.key === k); return g ? { votes: g.votes, pct: g.pct, quotas: g.quotas } : null; };
+      return [k, { y2026: pick(r.y2026), y2022: pick(r.y2022) }];
+    }))
+  }))
 };
 fs.writeFileSync(path.join(WEB, 'state.json'), JSON.stringify(state));
 fs.writeFileSync(path.join(WEB, 'booths.geojson'), JSON.stringify({ type: 'FeatureCollection', features: boothFeatures }));

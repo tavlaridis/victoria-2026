@@ -1,7 +1,7 @@
 <script>
   import { resolve } from '$app/paths';
   import DistrictPanel from '#lib/components/DistrictPanel.svelte';
-  import { METRICS, LONG_LABELS } from '#lib/parties.js';
+  import { PARTY_METRICS, LONG_LABELS } from '#lib/parties.js';
   let { data } = $props();
   let metric = $state('COAL');
 </script>
@@ -11,7 +11,7 @@
 <div class="page narrow">
   <p class="small"><a href={resolve('/districts/')}>← All districts</a> · <a href={resolve('/') + `?d=${data.d.slug}`}>Show on map</a></p>
   <label class="small">Party shown in the voting-centre table:
-    <select bind:value={metric}>{#each METRICS.filter((m) => m !== '2pp') as m}<option value={m}>{LONG_LABELS[m]}</option>{/each}</select>
+    <select bind:value={metric}>{#each PARTY_METRICS as m}<option value={m}>{LONG_LABELS[m]}</option>{/each}</select>
   </label>
   <DistrictPanel d={data.d} {metric} />
 </div>

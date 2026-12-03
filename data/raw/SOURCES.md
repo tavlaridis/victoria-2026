@@ -55,3 +55,9 @@ Always check the "State Election 20xx" header inside a blob file before using it
 |---|---|---|---|
 | `boundaries/state_assembly_2022.geojson` | `https://opendata.maps.vic.gov.au/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=open-data-platform:state_assembly_2022&outputFormat=application/json&srsName=EPSG:4326` | 2026-12-03T00:2xZ | Vicmap Admin, 88 districts, `ufi_created` 2021-11-19 (2021 redivision). |
 | `boundaries/state_council_2022.geojson` | same, `typeNames=open-data-platform:state_council_2022` | 2026-12-03T00:2xZ | Vicmap Admin, 8 regions. |
+
+## 2026 Legislative Council (provisional first preferences)
+
+| Local path | URL | Downloaded | Notes |
+|---|---|---|---|
+| `2026/lc_html/{region}/summary.html` | `https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/{Region}-Region-results` | see `2026/lc_html/_manifest.json` | Region summary pages: first preferences by group (above/below the line), indicative quota. Provisional: 26–43% of enrolled voters counted at 3 Dec 2026 18:45 AEDT. The VEC's LC spreadsheets (distribution of preferences, votes received) were still "No downloads available yet". Re-fetch with `npm run fetch:lc`. |

@@ -118,3 +118,19 @@ A running log. Newest items at the bottom of each section.
   boundaries.
 - Joint voting centres and out-of-district EVCs are drawn per (district, centre) row at the venue. When a district is
   selected, other districts' arrows are dimmed.
+
+## Changes requested after first deploy (2026-12-03, evening)
+
+- **Default map metric is now "Largest swing to any party"** (previously 2PP). Each booth's arrow is coloured by the
+  party whose primary share rose most (ALP, LIB, NAT, GRN, ONP, IND, OTH; COAL excluded to avoid double counting).
+  One Nation is the biggest gainer at ~1,460 of ~1,830 booths with a swing, because it contested few seats in 2022.
+- **2026 is the base layer.** Every booth gets a dot in its 2026 first-preference leader's colour. Booths with no
+  2022 comparison (new in 2026) or no swing for the chosen metric (e.g. 2PP in non-ALP/LNP seats) keep the dot and a
+  tooltip with 2026 first preferences instead of disappearing.
+- **LC 2026**: the VEC's region pages carry provisional first preferences, so they are used. Quotas computed here match the
+  VEC "indicative quota" column exactly. No distribution of preferences yet, so no elected members and no count stepper.
+  Shares are of a partial count (26–43% of enrolment), and early/postal votes are not spread evenly, so they will move.
+- **Greens and Victorian Socialists** have their own highlighted table on each region page and a comparison table on the
+  upper-house summary. VS has its own colour (#8B3A8F, validated against ALP/LIB/GRN/ONP). In the lower house VS is a party in its own right: its own booth/district/statewide primary and swing, a metric in the map selector, and a candidate in the "largest swing" view.
+- Cross-year LC party matching (`lcKey`) handles renames: Family First (Victoria), Libertarian / Liberal Democrats,
+  Shooters Fishers & Farmers, Sustainable Australia, Legalise Cannabis. Anything else unmatched is shown as "new".

@@ -5,7 +5,7 @@
   import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
   import { getJSON } from '#lib/data.js';
   import { COLORS, label, metricLabel } from '#lib/parties.js';
-  import { ARROW, boothValue, districtValue, drawArrow, strokeWidth } from '#lib/arrows.js';
+  import { ARROW, boothValue, districtValue, boothParty, districtParty, drawArrow, strokeWidth } from '#lib/arrows.js';
   import { pct, pts, int, tppWords, methodLabel } from '#lib/format.js';
 
   /** @type {{ summary: any, metric: string, view: 'auto'|'district'|'booth', selected: string|null, camera: any, onselect: (slug: string|null) => void, oncamera: (c: any) => void, onviewresolved?: (v: string) => void }} */
@@ -156,10 +156,14 @@
     if (v === 'district') {
       for (const d of summary.districts) {
         const val = districtValue(d, metric);
-        if (val == null || !d.label) continue;
+        if (!d.label) continue;
         const p = map.project(d.label);
         if (p.x < -60 || p.y < -60 || p.x > W + 60 || p.y > H + 60) continue;
-        const tip = drawArrow(ctx, p.x, p.y, val, metric, 2.6, maxLen, hovered?.props?.slug === d.slug && hovered.kind === 'district');
+        const hl = hovered?.props?.slug === d.slug && hovered.kind === 'district';
+        // 2026 result underneath: a dot in the leading party's colour, then the swing arrow from it.
+        dot(ctx, p.x, p.y, val == null ? 6 : 4, COLORS[d.leader ?? 'undetermined'] ?? COLORS.OTH, hl);
+        let tip = [p.x, p.y];
+        if (val != null) tip = drawArrow(ctx, p.x, p.y, val, metric, 2.6, maxLen, hl, districtParty(d, metric));
         drawn.push({ kind: 'district', x: p.x, y: p.y, tx: tip[0], ty: tip[1], props: d });
       }
       return;
@@ -172,31 +176,42 @@
       if (p.x < -60 || p.y < -60 || p.x > W + 60 || p.y > H + 60) continue;
       const dim = selected && pr.d !== selected;
       const val = boothValue(pr, metric);
-      if (pr.m === 'unmatched') {
-        // new booth: plain dot, no arrow
-        ctx.globalAlpha = dim ? 0.25 : 0.8;
-        ctx.fillStyle = '#7a7a7a';
-        ctx.strokeStyle = '#fff';
-        ctx.lineWidth = 1.2;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, 3, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.stroke();
+      const col = COLORS[pr.w] ?? COLORS.OTH;
+      if (dim) ctx.globalAlpha = 0.3;
+      if (val == null) {
+        // No swing for this booth (new in 2026, or this metric is unavailable): show the 2026 booth itself,
+        // a dot in the colour of its first-preference leader, larger for bigger booths.
+        dot(ctx, p.x, p.y, 3 + Math.min(3, Math.sqrt(pr.v / 12000) * 3), col, pr.id === hid);
         ctx.globalAlpha = 1;
         drawn.push({ kind: 'booth', x: p.x, y: p.y, tx: p.x, ty: p.y, props: pr });
         continue;
       }
-      if (val == null) continue;
-      if (pr.id === hid) { hiItem = { p, val, pr }; continue; }
-      if (dim) ctx.globalAlpha = 0.3;
-      const tip = drawArrow(ctx, p.x, p.y, val, metric, strokeWidth(pr.v), maxLen);
+      if (pr.id === hid) { hiItem = { p, val, pr, col }; ctx.globalAlpha = 1; continue; }
+      dot(ctx, p.x, p.y, 2.4, col, false);
+      const tip = drawArrow(ctx, p.x, p.y, val, metric, strokeWidth(pr.v), maxLen, false, boothParty(pr, metric));
+      ctx.globalAlpha = 1;
       drawn.push({ kind: 'booth', x: p.x, y: p.y, tx: tip[0], ty: tip[1], props: pr });
     }
     if (hiItem) {
-      const tip = drawArrow(ctx, hiItem.p.x, hiItem.p.y, hiItem.val, metric, strokeWidth(hiItem.pr.v), maxLen, true);
+      dot(ctx, hiItem.p.x, hiItem.p.y, 3, hiItem.col, true);
+      const tip = drawArrow(ctx, hiItem.p.x, hiItem.p.y, hiItem.val, metric, strokeWidth(hiItem.pr.v), maxLen, true, boothParty(hiItem.pr, metric));
       drawn.push({ kind: 'booth', x: hiItem.p.x, y: hiItem.p.y, tx: tip[0], ty: tip[1], props: hiItem.pr });
     }
   }
+
+  function dot(ctx, x, y, r, fill, highlight) {
+    ctx.fillStyle = fill;
+    ctx.strokeStyle = highlight ? '#111' : '#fff';
+    ctx.lineWidth = highlight ? 1.6 : 1.1;
+    ctx.beginPath();
+    ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.stroke();
+  }
+
+  /** Top three first-preference shares at a booth (2026), from the compact feature props. */
+  const GROUPS = ['ALP', 'LIB', 'NAT', 'GRN', 'VS', 'ONP', 'IND', 'OTH'];
+  const top3 = (p) => GROUPS.map((k) => [k, p['p' + k]]).filter(([, v]) => v != null).sort((a, b) => b[1] - a[1]).slice(0, 3);
 
   // distance from point to the arrow's shaft
   function segDist(px, py, a) {
@@ -255,36 +270,44 @@
     {@const p = hovered.props}
     <div class="tooltip" style="left:{Math.min(hovered.x + 14, (container?.clientWidth ?? 400) - 290)}px; top:{hovered.y + 14}px">
       {#if hovered.kind === 'booth'}
+        {@const val = boothValue(p, metric)}
         <h4>{p.n}</h4>
         <div class="muted">{p.e ? 'Early voting centre (EVC)' : 'Election-day booth'} · {dname(p.d)} District{p.sb ? ` · ${p.sb}` : ''}</div>
-        {#if p.m === 'unmatched'}
-          <p style="margin:6px 0 0">New booth — no 2022 comparison.</p>
-          <dl><dt>Formal votes</dt><dd>{int(p.v)}</dd></dl>
-        {:else}
-          <dl>
-            {#if metric === '2pp'}
-              {#if p.t6 != null && p.t != null}
-                <dt>Coalition 2PP 2026</dt><dd>{pct(p.t6)}</dd>
-                <dt>Coalition 2PP 2022</dt><dd>{pct(p.t6 - p.t)}</dd>
-                <dt>Swing</dt><dd>{tppWords(p.t)}</dd>
-              {:else}
-                <dt>2PP</dt><dd>Not available</dd>
-              {/if}
-            {:else}
-              <dt>{label(metric)} 2026</dt><dd>{pct(p['p' + metric])}</dd>
-              <dt>{label(metric)} 2022</dt><dd>{p['s' + metric] != null ? pct(p['p' + metric] - p['s' + metric]) : '—'}</dd>
-              <dt>Swing</dt><dd>{pts(p['s' + metric])} pts</dd>
+        <dl>
+          <dt>2026 first preferences</dt><dd></dd>
+          {#each top3(p) as [k, v]}<dt>{label(k)}</dt><dd>{pct(v)}</dd>{/each}
+          <dt>Formal votes</dt><dd>{int(p.v)}</dd>
+        </dl>
+        <dl>
+          {#if metric === 'top'}
+            {#if p.ts != null}<dt>Largest swing</dt><dd>{label(p.tc)} {pts(p.ts)} pts</dd>{/if}
+          {:else if metric === '2pp'}
+            {#if p.t6 != null && p.t != null}
+              <dt>Coalition 2PP 2026</dt><dd>{pct(p.t6)}</dd>
+              <dt>Coalition 2PP 2022</dt><dd>{pct(p.t6 - p.t)}</dd>
+              <dt>Swing</dt><dd>{tppWords(p.t)}</dd>
             {/if}
-            <dt>Formal votes</dt><dd>{int(p.v)}</dd>
-          </dl>
-          {#if p.m === 'district_early'}<p class="small muted" style="margin:6px 0 0">Compared with 2022 early votes across the district.</p>{/if}
-          {#if p.ap}<p class="small muted" style="margin:6px 0 0">Location approximate.</p>{/if}
+          {:else}
+            <dt>{label(metric)} swing</dt><dd>{p['s' + metric] != null ? `${pts(p['s' + metric])} pts` : '—'}</dd>
+          {/if}
+        </dl>
+        {#if val == null}
+          <p class="small muted" style="margin:6px 0 0">
+            {#if p.m === 'unmatched'}New booth in 2026 — no 2022 comparison, so no swing. The dot shows the 2026 leader.
+            {:else if metric === '2pp'}No 2PP swing here (the final contest is not Labor v Coalition, or the 2CP count is incomplete). The dot shows the 2026 leader.
+            {:else}No swing to show for this metric. The dot shows the 2026 leader.{/if}
+          </p>
+        {:else if p.m === 'district_early'}
+          <p class="small muted" style="margin:6px 0 0">Compared with 2022 early votes across the district.</p>
         {/if}
+        {#if p.ap}<p class="small muted" style="margin:6px 0 0">Location approximate.</p>{/if}
       {:else}
         <h4>{p.name}</h4>
         <div class="muted">{p.leader ? `${label(p.leader)} ${p.leader_basis === 'declared' ? 'won' : 'leading'}` : 'Undetermined'} · 2022: {label(p.held22)}</div>
         <dl>
-          {#if metric === '2pp'}
+          {#if metric === 'top'}
+            {#if p.top}<dt>Largest swing</dt><dd>{label(p.top.code)} {pts(p.top.swing)} pts</dd>{/if}
+          {:else if metric === '2pp'}
             {#if p.tpp}
               <dt>Coalition 2PP 2026</dt><dd>{pct(p.tpp.coal26)}</dd>
               <dt>Swing</dt><dd>{tppWords(p.tpp.swing)}</dd>

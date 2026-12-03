@@ -6,12 +6,12 @@
   import ArrowLegend from '#lib/components/ArrowLegend.svelte';
   import DistrictPanel from '#lib/components/DistrictPanel.svelte';
   import { getJSON } from '#lib/data.js';
-  import { METRICS, LONG_LABELS, metricLabel } from '#lib/parties.js';
+  import { METRICS, PARTY_METRICS, LONG_LABELS, metricLabel } from '#lib/parties.js';
 
   let { data } = $props();
   const summary = $derived(data.state);
 
-  let metric = $state('2pp');
+  let metric = $state('top');
   let view = $state('auto');
   let selected = $state(null);
   let camera = $state(null);
@@ -41,7 +41,7 @@
   function syncUrl() {
     if (!ready) return;
     const q = new URLSearchParams();
-    if (metric !== '2pp') q.set('m', metric);
+    if (metric !== 'top') q.set('m', metric);
     if (view !== 'auto') q.set('v', view);
     if (selected) q.set('d', selected);
     if (camera) q.set('c', `${camera.lng},${camera.lat},${camera.zoom}`);
@@ -128,9 +128,10 @@
     <div class="ctl-row">
       <label class="visually-hidden" for="metric">Metric</label>
       <select id="metric" bind:value={metric}>
+        <option value="top">Largest swing to any party</option>
         <option value="2pp">2PP swing — Labor v Coalition</option>
-        <optgroup label="Primary vote swing">
-          {#each METRICS.filter((m) => m !== '2pp') as m}<option value={m}>{LONG_LABELS[m]}</option>{/each}
+        <optgroup label="Primary vote swing, one party">
+          {#each PARTY_METRICS as m}<option value={m}>{LONG_LABELS[m]}</option>{/each}
         </optgroup>
       </select>
     </div>

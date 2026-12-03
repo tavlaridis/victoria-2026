@@ -11,7 +11,7 @@
   let filter = $state('');
   const regionName = (slug) => s.lc.find((r) => r.slug === slug)?.name.replace(' Region', '') ?? slug;
   const get = (d, k) =>
-    ({ name: d.name, region: regionName(d.region), held: label(d.held22), lead: label(d.leader), change: d.change ? 1 : 0, margin: d.margin, tpp: d.tpp?.coal26, tppSwing: d.tpp?.swing, ALP: d.swing?.ALP, COAL: d.swing?.COAL, GRN: d.swing?.GRN, ONP: d.swing?.ONP })[k];
+    ({ name: d.name, region: regionName(d.region), held: label(d.held22), lead: label(d.leader), change: d.change ? 1 : 0, margin: d.margin, tpp: d.tpp?.coal26, tppSwing: d.tpp?.swing, ALP: d.swing?.ALP, COAL: d.swing?.COAL, GRN: d.swing?.GRN, VS: d.swing?.VS, ONP: d.swing?.ONP })[k];
   const rows = $derived(sorter.apply(s.districts.filter((d) => (d.name + ' ' + regionName(d.region)).toLowerCase().includes(filter.toLowerCase())), get));
 </script>
 
@@ -36,6 +36,7 @@
           <SortTh {sorter} key="ALP" num>ALP</SortTh>
           <SortTh {sorter} key="COAL" num>Coalition</SortTh>
           <SortTh {sorter} key="GRN" num>Greens</SortTh>
+          <SortTh {sorter} key="VS" num>Vic. Socialists</SortTh>
           <SortTh {sorter} key="ONP" num>One Nation</SortTh>
         </tr>
       </thead>
@@ -53,6 +54,7 @@
             <td class="num">{pts(d.swing?.ALP)}</td>
             <td class="num">{pts(d.swing?.COAL)}</td>
             <td class="num">{pts(d.swing?.GRN)}</td>
+            <td class="num">{pts(d.swing?.VS)}</td>
             <td class="num">{pts(d.swing?.ONP)}</td>
           </tr>
         {/each}

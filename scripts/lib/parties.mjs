@@ -11,17 +11,18 @@ export function partyCode(name) {
   if (/nationals/i.test(p)) return 'NAT';
   if (/greens/i.test(p)) return 'GRN';
   if (/one nation/i.test(p)) return 'ONP';
+  if (/^victorian socialists$/i.test(p)) return 'VS';
   return 'OTH';
 }
 
 /** Swing groups shown in the UI. COAL = LIB + NAT. */
-export const GROUPS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'ONP', 'IND', 'OTH'];
+export const GROUPS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'VS', 'ONP', 'IND', 'OTH'];
 export const GROUP_LABELS = {
   ALP: 'Labor', LIB: 'Liberal', NAT: 'Nationals', COAL: 'Coalition (Lib + Nat)', GRN: 'Greens',
   ONP: 'One Nation', IND: 'Independents (combined)', OTH: 'Others'
 };
 /** Groups that are a single party; for these "did not contest" is meaningful. */
-export const PARTY_GROUPS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'ONP'];
+export const PARTY_GROUPS = ['ALP', 'LIB', 'NAT', 'COAL', 'GRN', 'VS', 'ONP'];
 
 /** Sum votes by group. `cands` = [{code}], `votes` = numbers aligned with cands. */
 export function groupVotes(cands, votes) {

@@ -106,6 +106,10 @@ export function runChecks({ n26, o22, stateIdx, lc, districts, outDir }) {
     if (y.distribution_status === 'complete' && y.elected.length !== 5) badL.push(`${y.year} ${r.slug}: ${y.elected.length} elected`);
   }
   check('LC: group votes, ATL+BTL, quota and 5 elected reconcile with VEC files', !badL.length, badL.join('; '));
-  check('LC 2026: results published', lc.every((r) => r.y2026), 'No 2026 LC files yet (VEC declarations due 16–18 Dec 2026)', 'warn');
+  const q26 = [];
+  for (const r of lc) for (const g of r.y2026?.groups ?? []) if (g.vec_quotas != null && Math.abs(g.quotas - g.vec_quotas) > 0.011) q26.push(`${r.slug} ${g.party}: ${g.quotas} vs VEC ${g.vec_quotas}`);
+  check('LC 2026: our quota figures match the VEC "indicative quota" column', !q26.length, q26.slice(0, 4).join('; '));
+  check('LC 2026: region results published', lc.every((r) => r.y2026), 'Some regions have no 2026 data');
+  check('LC 2026: distribution of preferences and elected members published', lc.every((r) => r.y2026?.distribution_status === 'complete'), 'Only provisional first preferences so far (VEC declarations due 16–18 Dec 2026)', 'warn');
   return res;
 }

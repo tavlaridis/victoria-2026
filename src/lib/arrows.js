@@ -29,10 +29,14 @@ export const arrowLength = (abs, maxLen) => (abs == null ? 0 : Math.max(ARROW.MI
 export const strokeWidth = (votes) => Math.min(ARROW.W_MAX, ARROW.W_MIN + (ARROW.W_MAX - ARROW.W_MIN) * Math.sqrt(Math.max(0, votes) / ARROW.V_REF));
 
 /** Value whose sign is the arrow direction (+ = right). 2PP: + = swing to Coalition. Primary: + = gain. */
-export const boothValue = (p, metric) => (metric === '2pp' ? p.t : p['s' + metric]) ?? null;
-export const districtValue = (d, metric) => (metric === '2pp' ? d.tpp?.swing : d.swing?.[metric]) ?? null;
+export const boothValue = (p, metric) => (metric === 'top' ? p.ts : metric === '2pp' ? p.t : p['s' + metric]) ?? null;
+export const districtValue = (d, metric) => (metric === 'top' ? d.top?.swing : metric === '2pp' ? d.tpp?.swing : d.swing?.[metric]) ?? null;
+/** Party an arrow belongs to in 'top' mode (colour = the party gaining most). */
+export const boothParty = (p, metric) => (metric === 'top' ? p.tc : null);
+export const districtParty = (d, metric) => (metric === 'top' ? d.top?.code : null);
 
-export function arrowStyle(value, metric) {
+export function arrowStyle(value, metric, party = null) {
+  if (metric === 'top') return { color: COLORS[party] ?? COLORS.OTH, alpha: ARROW.GAIN_ALPHA };
   if (metric === '2pp') return { color: value >= 0 ? COLORS.COAL : COLORS.ALP, alpha: ARROW.GAIN_ALPHA };
   return { color: COLORS[metric], alpha: value >= 0 ? ARROW.GAIN_ALPHA : ARROW.LOSS_ALPHA };
 }
@@ -41,7 +45,7 @@ export function arrowStyle(value, metric) {
  * Draw one arrow whose tail sits at (x, y). Returns the tip, for hit testing.
  * A 2px white halo under each arrow keeps overlapping arrows legible.
  */
-export function drawArrow(ctx, x, y, value, metric, width, maxLen, highlight = false) {
+export function drawArrow(ctx, x, y, value, metric, width, maxLen, highlight = false, party = null) {
   const dir = value >= 0 ? 1 : -1;
   const len = arrowLength(Math.abs(value), maxLen);
   const ang = ((ARROW.ANGLE_DEG + ARROW.ANGLE_PER_PT * Math.min(Math.abs(value), ARROW.CAP)) * Math.PI) / 180;
@@ -51,7 +55,7 @@ export function drawArrow(ctx, x, y, value, metric, width, maxLen, highlight = f
   const back = Math.atan2(ty - y, tx - x);
   const hx1 = tx - head * Math.cos(back - 0.5), hy1 = ty - head * Math.sin(back - 0.5);
   const hx2 = tx - head * Math.cos(back + 0.5), hy2 = ty - head * Math.sin(back + 0.5);
-  const { color, alpha } = arrowStyle(value, metric);
+  const { color, alpha } = arrowStyle(value, metric, party);
   const w = highlight ? width + 1.5 : width;
 
   const path = () => {

@@ -9,7 +9,7 @@
   "name": "2026: district totals sum to the VEC statewide totals",
   "ok": false,
   "severity": "warn",
-  "detail": "districts 3,774,110 total / 3,562,920 formal vs state page 3,411,575 / 3,224,900 — expected while provisional: the state page \"reflect[s] the recheck count progress\""
+  "detail": "districts 3,854,586 total / 3,636,995 formal vs state page 3,716,500 / 3,506,987 — expected while provisional: the state page \"reflect[s] the recheck count progress\""
  },
  {
   "name": "2026: all 88 districts present",
@@ -72,9 +72,21 @@
   "detail": ""
  },
  {
-  "name": "LC 2026: results published",
+  "name": "LC 2026: our quota figures match the VEC \"indicative quota\" column",
+  "ok": true,
+  "severity": "error",
+  "detail": ""
+ },
+ {
+  "name": "LC 2026: region results published",
+  "ok": true,
+  "severity": "error",
+  "detail": ""
+ },
+ {
+  "name": "LC 2026: distribution of preferences and elected members published",
   "ok": false,
   "severity": "warn",
-  "detail": "No 2026 LC files yet (VEC declarations due 16–18 Dec 2026)"
+  "detail": "Only provisional first preferences so far (VEC declarations due 16–18 Dec 2026)"
  }
 ]
