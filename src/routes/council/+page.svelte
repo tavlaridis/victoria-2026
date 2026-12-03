@@ -1,19 +1,22 @@
 <script>
   import { resolve } from '$app/paths';
   import Chamber from '#lib/components/Chamber.svelte';
-  import { COLORS } from '#lib/parties.js';
-  import { lcColor, lcLabel, seatsByParty } from '#lib/lc.js';
+  import { lcColor, seatLabel, seatCode } from '#lib/lc.js';
   import { pct, pts } from '#lib/format.js';
 
   let { data } = $props();
   const lc = $derived(data.state.lc);
   const all22 = $derived(lc.flatMap((r) => r.elected2022));
-  const all26 = $derived(lc.flatMap((r) => r.elected2026));
-  const parties = $derived(seatsByParty(all22.length ? [...all22, ...all26] : all26).map((p) => p.party));
-  const count = (members, party) => members.filter((e) => lcLabel(e.code, e.party) === party).length;
+  const proj = $derived(lc.flatMap((r) => r.projected2026));
+  const inDoubt = $derived(lc.reduce((a, r) => a + (r.in_doubt2026 ?? 0), 0));
   const has26 = $derived(lc.some((r) => r.has2026));
-  const allDone = $derived(lc.every((r) => r.elected2026.length === 5));
+  const chamber26 = $derived(proj.map((m) => ({ code: seatCode(m), party: m.party, likely: m.status === 'likely' })));
+  const labels = $derived([...new Map([...all22, ...proj].map((m) => [seatLabel(m), seatCode(m)])).entries()].map(([label, code]) => ({ label, code })));
+  const n = (list, label, status = null) => list.filter((m) => seatLabel(m) === label && (status == null || m.status === status)).length;
+  const sorted = $derived([...labels].sort((a, b) => n(proj, b.label) + n(all22, b.label) / 100 - (n(proj, a.label) + n(all22, a.label) / 100)));
   const regionShort = (r) => r.name.replace(' Region', '').replace('Metropolitan', 'Metro');
+  const counted = $derived(lc.map((r) => r.counted_pct_of_enrolment).filter((x) => x != null));
+  const seatsOf = (r, code) => r.projected2026.filter((m) => seatCode(m) === code).length;
 </script>
 
 <svelte:head><title>Upper house — Victorian state election 2026</title></svelte:head>
@@ -22,10 +25,11 @@
   <h1>Legislative Council</h1>
   <p class="lede">Eight regions each elect five members by proportional representation (40 seats). The quota in each region is floor(formal votes ÷ 6) + 1.</p>
 
-  {#if has26 && !allDone}
+  {#if has26}
     <p class="note warn">
-      <strong>Provisional first preferences are in; seats are not.</strong> The VEC has published first preferences by group for all eight regions, with {Math.min(...lc.map((r) => r.counted_pct_of_enrolment ?? 100))}–{Math.max(...lc.map((r) => r.counted_pct_of_enrolment ?? 0))}% of enrolled voters counted
-      (last updated {lc[0].last_updated} AEDT). It has not yet published preference distributions or elected members, and plans to declare all eight regions between 16 and 18 December 2026. The 2026 chamber below fills in when it does.
+      <strong>Provisional, and projected rather than declared.</strong> 2026 figures are from the <a href="https://www.abc.net.au/news/elections/vic/2026/guide/lc-results">ABC News results pages</a>
+      with {Math.min(...counted)}–{Math.max(...counted)}% of enrolled voters counted (ABC pages updated {lc[0].last_updated}). “Won” and “likely” are the <strong>ABC's projections</strong>, not official results:
+      the VEC distributes preferences by computer once all votes are in, and plans to declare all eight regions between 16 and 18 December 2026.
     </p>
   {/if}
 
@@ -36,16 +40,36 @@
   </div>
 
   <div class="grid-2 chambers">
-    <Chamber members={all22} title="2022 (elected)" />
-    <Chamber members={all26} title={all26.length ? '2026 (elected)' : '2026 (not yet determined)'} />
+    <Chamber members={all22.map((m) => ({ code: seatCode(m), party: m.party }))} title="2022 (elected)" />
+    <Chamber members={chamber26} title="2026 (ABC projection)" />
+  </div>
+  <p class="small muted">2026: solid = won, faded with a dashed ring = likely, hollow = {inDoubt} seats still in doubt (to be decided on preferences).</p>
+
+  <h2>Projected seats by party</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Party</th><th class="num">2022 elected</th><th class="num">2026 won</th><th class="num">2026 likely</th><th class="num">2026 total</th></tr></thead>
+      <tbody>
+        {#each sorted as p}
+          <tr>
+            <td><span class="swatch" style="background:{lcColor({ code: p.code })}"></span>{p.label}</td>
+            <td class="num">{n(all22, p.label) || ''}</td>
+            <td class="num">{n(proj, p.label, 'won') || ''}</td>
+            <td class="num">{n(proj, p.label, 'likely') || ''}</td>
+            <td class="num"><strong>{n(proj, p.label) || ''}</strong></td>
+          </tr>
+        {/each}
+        <tr><td class="muted">In doubt</td><td></td><td></td><td></td><td class="num"><strong>{inDoubt}</strong></td></tr>
+      </tbody>
+    </table>
   </div>
 
-  <h2>Greens and Victorian Socialists: first preferences</h2>
+  <h2>Greens and Victorian Socialists</h2>
   <div class="table-wrap">
     <table>
       <thead>
-        <tr><th rowspan="2">Region</th><th colspan="3" class="grp">The Greens</th><th colspan="3" class="grp">Victorian Socialists</th></tr>
-        <tr><th class="num">2026 %</th><th class="num">Quotas</th><th class="num">vs 2022</th><th class="num">2026 %</th><th class="num">Quotas</th><th class="num">vs 2022</th></tr>
+        <tr><th rowspan="2">Region</th><th colspan="4" class="grp">The Greens</th><th colspan="4" class="grp">Victorian Socialists</th></tr>
+        <tr><th class="num">2026 %</th><th class="num">Quotas</th><th class="num">vs 2022</th><th class="num">Seats</th><th class="num">2026 %</th><th class="num">Quotas</th><th class="num">vs 2022</th><th class="num">Seats</th></tr>
       </thead>
       <tbody>
         {#each lc as r}
@@ -56,37 +80,39 @@
               <td class="num">{m.y2026 ? pct(m.y2026.pct, 2) : '—'}</td>
               <td class="num">{m.y2026 ? m.y2026.quotas.toFixed(2) : '—'}</td>
               <td class="num">{m.y2026 && m.y2022 ? pts(m.y2026.pct - m.y2022.pct, 2) : m.y2026 ? 'new' : ''}</td>
+              <td class="num">{seatsOf(r, k) || ''}</td>
             {/each}
           </tr>
         {/each}
       </tbody>
     </table>
   </div>
-  <p class="small muted">Provisional: shares are of the votes counted so far (see above). “Quotas” = votes ÷ quota, with the quota calculated on votes counted so far. 2022 figures are the final result.</p>
+  <p class="small muted">Shares are of the votes counted so far. “Quotas” = votes ÷ quota (quota on votes counted so far). “Seats” = seats the ABC projects as won or likely; a blank means none projected, including seats still in doubt. 2022 figures are the final result.</p>
 
-  <h2>Seats by party and region</h2>
+  <h2>Seats by region</h2>
   <div class="table-wrap">
     <table>
       <thead>
-        <tr><th>Party</th>{#each lc as r}<th class="num"><a href={resolve('/council/[region]', { region: r.slug })}>{r.name.replace(' Region', '').replace('Metropolitan', 'Metro')}</a></th>{/each}<th class="num">Total</th></tr>
+        <tr><th>Party</th>{#each lc as r}<th class="num"><a href={resolve('/council/[region]', { region: r.slug })}>{regionShort(r)}</a></th>{/each}</tr>
       </thead>
       <tbody>
-        {#each parties as p}
-          {@const code = all22.concat(all26).find((e) => lcLabel(e.code, e.party) === p)?.code}
+        {#each sorted as p}
           <tr>
-            <td><span class="swatch" style="background:{lcColor({ code })}"></span>{p}</td>
-            {#each lc as r}<td class="num">{count(r.elected2022, p) || ''}{#if all26.length}<span class="muted"> / {count(r.elected2026, p) || 0}</span>{/if}</td>{/each}
-            <td class="num"><strong>{count(all22, p)}</strong>{#if all26.length}<span class="muted"> / {count(all26, p)}</span>{/if}</td>
+            <td><span class="swatch" style="background:{lcColor({ code: p.code })}"></span>{p.label}</td>
+            {#each lc as r}
+              <td class="num">{r.elected2022.filter((m) => seatLabel(m) === p.label).length || ''}<span class="muted"> / {r.projected2026.filter((m) => seatLabel(m) === p.label).length || ''}</span></td>
+            {/each}
           </tr>
         {/each}
+        <tr><td class="muted">In doubt</td>{#each lc as r}<td class="num"><span class="muted">/ </span>{r.in_doubt2026 || ''}</td>{/each}</tr>
       </tbody>
     </table>
   </div>
-  <p class="small muted">{all26.length ? 'Cells show 2022 / 2026.' : 'Cells show 2022 seats; 2026 seats are not yet determined.'} Liberal and Nationals candidates ran on joint tickets in some country regions; those members are shown as a joint ticket because the VEC files list the ticket, not each member's party.</p>
+  <p class="small muted">Cells show 2022 elected / 2026 projected (won + likely). Liberal and Nationals are combined: the VEC's 2022 files list joint tickets in some regions, the ABC's 2026 pages list each member's party.</p>
 </div>
 
 <style>
-  .chambers { margin: 20px 0; align-items: end; }
+  .chambers { margin: 20px 0 4px; align-items: end; }
   .explainer { border: 1px solid var(--rule); border-radius: 8px; padding: 4px 16px 8px; margin: 16px 0; background: var(--surface-2); }
   .explainer h2 { font-size: 1rem; margin-top: 0.8em; }
   th a { color: inherit; }

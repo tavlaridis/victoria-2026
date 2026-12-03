@@ -12,7 +12,8 @@
     "dev": "npm run site:data && vite dev",
     "build": "npm run site:data && vite build",
     "preview": "vite preview",
-    "fetch:lc": "node scripts/fetch/fetch-vec-lc.mjs"
+    "fetch:lc": "node scripts/fetch/fetch-vec-lc.mjs",
+    "fetch:abc-lc": "node scripts/fetch/fetch-abc-lc.mjs"
   },
   "keywords": [],
   "author": "",

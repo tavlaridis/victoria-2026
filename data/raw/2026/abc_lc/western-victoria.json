@@ -1,0 +1,167 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-wvic",
+ "fetched_at": "2026-12-03T08:31:18.505Z",
+ "abc_updated": "6:56pm, 3 Dec",
+ "counted_pct": 37.3,
+ "seats": 5,
+ "formal": 220253,
+ "informal": 8261,
+ "enrolment": 613399,
+ "quota": 36709,
+ "groups": [
+  {
+   "letter": "F",
+   "name": "Liberal/National",
+   "votes": 66575,
+   "swing": 3.2,
+   "quotas": 1.81,
+   "seats_won": 1
+  },
+  {
+   "letter": "K",
+   "name": "One Nation",
+   "votes": 57679,
+   "swing": 23.5,
+   "quotas": 1.57,
+   "seats_won": 1
+  },
+  {
+   "letter": "A",
+   "name": "Greens",
+   "votes": 35188,
+   "swing": 7.3,
+   "quotas": 0.96,
+   "seats_won": 1
+  },
+  {
+   "letter": "C",
+   "name": "Labor",
+   "votes": 34629,
+   "swing": -19.8,
+   "quotas": 0.94,
+   "seats_won": 1
+  },
+  {
+   "letter": "D",
+   "name": "Legalise Cannabis",
+   "votes": 6797,
+   "swing": -1.9,
+   "quotas": 0.19,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Victorian Socialists",
+   "votes": 3730,
+   "swing": 1,
+   "quotas": 0.1,
+   "seats_won": 0
+  },
+  {
+   "letter": "N",
+   "name": "Family First",
+   "votes": 3460,
+   "swing": -0.5,
+   "quotas": 0.09,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Sustainable Australia",
+   "votes": 3015,
+   "swing": 0.9,
+   "quotas": 0.08,
+   "seats_won": 0
+  },
+  {
+   "letter": "M",
+   "name": "Shooters Fishers",
+   "votes": 2888,
+   "swing": -2.4,
+   "quotas": 0.08,
+   "seats_won": 0
+  },
+  {
+   "letter": "H",
+   "name": "Group H - Aleta Moriarty",
+   "votes": 1773,
+   "swing": null,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Australian Democrats",
+   "votes": 1177,
+   "swing": null,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Libertarian",
+   "votes": 1104,
+   "swing": -2.8,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "L",
+   "name": "Democratic Labour",
+   "votes": 1056,
+   "swing": -1.7,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Socialist Alliance",
+   "votes": 837,
+   "swing": null,
+   "quotas": 0.02,
+   "seats_won": 0
+  },
+  {
+   "letter": "O",
+   "name": "The Republican",
+   "votes": 224,
+   "swing": null,
+   "quotas": 0.01,
+   "seats_won": 0
+  },
+  {
+   "letter": "UG",
+   "name": "Ungrouped",
+   "votes": 121,
+   "swing": null,
+   "quotas": 0,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "Bev McArthur",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Chris Burson",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Greens",
+   "name": "Sarah Mansfield",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Labor",
+   "name": "Kate Maxfield",
+   "status": "likely",
+   "label": "Likely"
+  }
+ ]
+}

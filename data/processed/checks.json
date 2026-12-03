@@ -78,7 +78,7 @@
   "detail": ""
  },
  {
-  "name": "LC 2026: our quota figures match the VEC \"indicative quota\" column",
+  "name": "LC 2026: quotas match the source, and ABC seats agree with named members",
   "ok": true,
   "severity": "error",
   "detail": ""

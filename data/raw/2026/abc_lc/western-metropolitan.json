@@ -1,0 +1,143 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-wmet",
+ "fetched_at": "2026-12-03T08:31:12.398Z",
+ "abc_updated": "7:09pm, 3 Dec",
+ "counted_pct": 29.2,
+ "seats": 5,
+ "formal": 173336,
+ "informal": 6537,
+ "enrolment": 616432,
+ "quota": 28890,
+ "groups": [
+  {
+   "letter": "C",
+   "name": "Liberal/National",
+   "votes": 48398,
+   "swing": 3.5,
+   "quotas": 1.68,
+   "seats_won": 1
+  },
+  {
+   "letter": "E",
+   "name": "Labor",
+   "votes": 36489,
+   "swing": -16,
+   "quotas": 1.26,
+   "seats_won": 1
+  },
+  {
+   "letter": "K",
+   "name": "One Nation",
+   "votes": 34390,
+   "swing": 18.1,
+   "quotas": 1.19,
+   "seats_won": 1
+  },
+  {
+   "letter": "I",
+   "name": "Greens",
+   "votes": 23683,
+   "swing": 5.6,
+   "quotas": 0.82,
+   "seats_won": 1
+  },
+  {
+   "letter": "D",
+   "name": "Victorian Socialists",
+   "votes": 9513,
+   "swing": 1.9,
+   "quotas": 0.33,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Legalise Cannabis",
+   "votes": 5531,
+   "swing": -1.1,
+   "quotas": 0.19,
+   "seats_won": 0
+  },
+  {
+   "letter": "A",
+   "name": "Democratic Labour",
+   "votes": 4732,
+   "swing": -2.5,
+   "quotas": 0.16,
+   "seats_won": 0
+  },
+  {
+   "letter": "H",
+   "name": "Family First",
+   "votes": 4134,
+   "swing": -0.8,
+   "quotas": 0.14,
+   "seats_won": 0
+  },
+  {
+   "letter": "L",
+   "name": "West Party",
+   "votes": 3815,
+   "swing": null,
+   "quotas": 0.13,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Sustainable Australia",
+   "votes": 1431,
+   "swing": 0.4,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "F",
+   "name": "Australian Democrats",
+   "votes": 773,
+   "swing": null,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "The Republican",
+   "votes": 380,
+   "swing": null,
+   "quotas": 0.01,
+   "seats_won": 0
+  },
+  {
+   "letter": "UG",
+   "name": "Ungrouped",
+   "votes": 67,
+   "swing": null,
+   "quotas": 0,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "Roshena Campbell",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Labor",
+   "name": "Lizzie Blandthorn",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Fiona Lopez",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Greens",
+   "name": "Brittney Henderson",
+   "status": "won",
+   "label": "Won"
+  }
+ ]
+}

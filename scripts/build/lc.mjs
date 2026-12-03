@@ -26,7 +26,9 @@ export function lcPartyCode(p) {
 
 /** Stable cross-year key for a group: major parties by code, others by lower-cased name. */
 export function lcKey(party, code) {
-  if (['ALP', 'GRN', 'ONP', 'VS', 'COAL', 'LIB', 'NAT'].includes(code)) return code;
+  // Liberal, Nationals and the joint Liberal/Nationals ticket are one party for year-to-year comparison
+  if (['LIB', 'NAT', 'COAL'].includes(code)) return 'COAL';
+  if (['ALP', 'GRN', 'ONP', 'VS'].includes(code)) return code;
   const n = String(party ?? '').toLowerCase().replace(/&/g, 'and');
   // Parties that were renamed between 2022 and 2026
   if (/libertarian|liberal democrats/.test(n)) return 'libertarian';
@@ -34,6 +36,7 @@ export function lcKey(party, code) {
   if (/family first/.test(n)) return 'family first';
   if (/sustainable australia/.test(n)) return 'sustainable australia';
   if (/legalise cannabis/.test(n)) return 'legalise cannabis';
+  if (/labour|dlp/.test(n)) return 'dlp';
   return n.replace(/[^a-z0-9 ]+/g, ' ').replace(/\b(the|party|victoria|victorian|vic)\b/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
@@ -173,8 +176,40 @@ export function loadRegion(year, region) {
   };
 }
 
-/** 2026 region built from the VEC's provisional region page (no count sheets yet). */
+/**
+ * 2026 region from the ABC News results page (data/raw/2026/abc_lc/{region}.json), which is the preferred source.
+ * The ABC table has no above/below-the-line split; "won"/"likely" members are the ABC's own projections.
+ */
+function abcRegion(region) {
+  const file = `data/raw/2026/abc_lc/${regionSlug(region)}.json`;
+  if (!fs.existsSync(file)) return null;
+  const a = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const formal = a.formal;
+  const quota = Math.floor(formal / 6) + 1;
+  const groups = a.groups
+    .map((g) => {
+      const code = lcPartyCode(g.name);
+      return {
+        letter: g.letter, party: g.name, code, key: lcKey(g.name, code), atl: null, btl: null, votes: g.votes,
+        pct: +((100 * g.votes) / formal).toFixed(2), quotas: +(g.votes / quota).toFixed(2), abc_quotas: g.quotas, abc_seats: g.seats_won,
+        candidates: [{ name: g.name, votes: g.votes }]
+      };
+    })
+    .sort((x, y) => y.votes - x.votes);
+  const projected = a.members.map((m) => ({ name: m.name, party: m.party, code: lcPartyCode(m.party), status: m.status, label: m.label }));
+  return {
+    year: 2026, provisional: true, source: 'abc', region: `${region} Region`, abc_url: a.source,
+    formal, abc_formal: a.formal, informal: a.informal, total: a.formal + a.informal, enrolment: a.enrolment,
+    counted_pct_of_enrolment: a.counted_pct, last_updated: a.abc_updated + ' AEDT', fetched_at: a.fetched_at,
+    atl: null, btl: null, quota, quota_abc: a.quota, quota_vec: null, dop_formal: null, printed: null,
+    groups, elected: [], projected, in_doubt: a.seats - projected.length, steps: null, distribution_status: 'pending'
+  };
+}
+
+/** 2026 region built from the VEC's provisional region page (fallback when there is no ABC file). */
 function provisionalRegion(region) {
+  const abc = abcRegion(region);
+  if (abc) return abc;
   const h = loadRegionHtml(region);
   if (!h) return null;
   const formal = h.sum.formal;

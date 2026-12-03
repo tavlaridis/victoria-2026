@@ -1,0 +1,149 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-seme",
+ "fetched_at": "2026-12-03T08:31:17.299Z",
+ "abc_updated": "6:55pm, 3 Dec",
+ "counted_pct": 35.1,
+ "seats": 5,
+ "formal": 201266,
+ "informal": 9212,
+ "enrolment": 598816,
+ "quota": 33545,
+ "groups": [
+  {
+   "letter": "K",
+   "name": "Liberal/National",
+   "votes": 66732,
+   "swing": 6.4,
+   "quotas": 1.99,
+   "seats_won": 2
+  },
+  {
+   "letter": "D",
+   "name": "Labor",
+   "votes": 44123,
+   "swing": -17.4,
+   "quotas": 1.32,
+   "seats_won": 1
+  },
+  {
+   "letter": "A",
+   "name": "One Nation",
+   "votes": 42092,
+   "swing": 19.1,
+   "quotas": 1.25,
+   "seats_won": 1
+  },
+  {
+   "letter": "H",
+   "name": "Greens",
+   "votes": 27203,
+   "swing": 6.8,
+   "quotas": 0.81,
+   "seats_won": 1
+  },
+  {
+   "letter": "F",
+   "name": "Legalise Cannabis",
+   "votes": 5934,
+   "swing": -2.3,
+   "quotas": 0.18,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Victorian Socialists",
+   "votes": 4403,
+   "swing": 1.8,
+   "quotas": 0.13,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Libertarian",
+   "votes": 2738,
+   "swing": -2.3,
+   "quotas": 0.08,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Sustainable Australia",
+   "votes": 2223,
+   "swing": 0.8,
+   "quotas": 0.07,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Christian Alliance",
+   "votes": 1831,
+   "swing": null,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "L",
+   "name": "Democratic Labour",
+   "votes": 1822,
+   "swing": -2.4,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "C",
+   "name": "Citizens",
+   "votes": 1026,
+   "swing": null,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Australian Democrats",
+   "votes": 1006,
+   "swing": null,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "UG",
+   "name": "Ungrouped",
+   "votes": 133,
+   "swing": null,
+   "quotas": 0,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "Phillip Pease",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Labor",
+   "name": "Lee Tarlamis",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Colleen Harkin",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Greens",
+   "name": "Matthew Kirwan",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Liberal",
+   "name": "Ann-Marie Hermans",
+   "status": "won",
+   "label": "Re-elected"
+  }
+ ]
+}

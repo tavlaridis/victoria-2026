@@ -43,7 +43,7 @@
       <p>
         <strong>Sources.</strong> Results, candidates and voting-centre locations: © Victorian Electoral Commission,
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Boundaries and geocoding: Vicmap Admin and Vicmap Address,
-        © State of Victoria (Department of Transport and Planning), CC BY 4.0. Basemap: © <a href="https://openfreemap.org">OpenFreeMap</a>,
+        © State of Victoria (Department of Transport and Planning), CC BY 4.0. 2026 upper-house results and projections: <a href="https://www.abc.net.au/news/elections/vic/2026/guide/lc-results">ABC News</a> (© ABC). Basemap: © <a href="https://openfreemap.org">OpenFreeMap</a>,
         © <a href="https://www.openmaptiles.org/">OpenMapTiles</a>, data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
       </p>
       <p class="muted small">

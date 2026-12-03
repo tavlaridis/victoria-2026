@@ -1,0 +1,133 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-smet",
+ "fetched_at": "2026-12-03T08:31:16.072Z",
+ "abc_updated": "6:53pm, 3 Dec",
+ "counted_pct": 42.8,
+ "seats": 5,
+ "formal": 237491,
+ "informal": 5002,
+ "enrolment": 567082,
+ "quota": 39582,
+ "groups": [
+  {
+   "letter": "F",
+   "name": "Liberal/National",
+   "votes": 109973,
+   "swing": 10.2,
+   "quotas": 2.78,
+   "seats_won": 3
+  },
+  {
+   "letter": "K",
+   "name": "Greens",
+   "votes": 43275,
+   "swing": 2.8,
+   "quotas": 1.09,
+   "seats_won": 1
+  },
+  {
+   "letter": "A",
+   "name": "Labor",
+   "votes": 40046,
+   "swing": -12.9,
+   "quotas": 1.01,
+   "seats_won": 1
+  },
+  {
+   "letter": "D",
+   "name": "One Nation",
+   "votes": 22503,
+   "swing": 8.8,
+   "quotas": 0.57,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Victorian Socialists",
+   "votes": 7416,
+   "swing": 2.6,
+   "quotas": 0.19,
+   "seats_won": 0
+  },
+  {
+   "letter": "C",
+   "name": "Legalise Cannabis",
+   "votes": 4632,
+   "swing": -1,
+   "quotas": 0.12,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Group J - Melissa Lowe",
+   "votes": 2919,
+   "swing": null,
+   "quotas": 0.07,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Family First",
+   "votes": 2316,
+   "swing": 0,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Australian Democrats",
+   "votes": 1867,
+   "swing": null,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "H",
+   "name": "Sustainable Australia",
+   "votes": 1813,
+   "swing": -0.3,
+   "quotas": 0.05,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Democratic Labour",
+   "votes": 731,
+   "swing": -1.9,
+   "quotas": 0.02,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "David Davis",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Greens",
+   "name": "Katherine Copsey",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Labor",
+   "name": "John Berger",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Liberal",
+   "name": "Georgie Crozier",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Liberal",
+   "name": "Xavier Boffa",
+   "status": "likely",
+   "label": "Likely"
+  }
+ ]
+}

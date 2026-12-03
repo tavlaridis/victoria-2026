@@ -1,0 +1,151 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-nvic",
+ "fetched_at": "2026-12-03T08:31:19.892Z",
+ "abc_updated": "6:54pm, 3 Dec",
+ "counted_pct": 39.2,
+ "seats": 5,
+ "formal": 216323,
+ "informal": 7193,
+ "enrolment": 570598,
+ "quota": 36054,
+ "groups": [
+  {
+   "letter": "H",
+   "name": "One Nation",
+   "votes": 70689,
+   "swing": 29,
+   "quotas": 1.96,
+   "seats_won": 2
+  },
+  {
+   "letter": "J",
+   "name": "Liberal/National",
+   "votes": 69285,
+   "swing": -3,
+   "quotas": 1.92,
+   "seats_won": 2
+  },
+  {
+   "letter": "C",
+   "name": "Labor",
+   "votes": 25774,
+   "swing": -16.9,
+   "quotas": 0.71,
+   "seats_won": 0
+  },
+  {
+   "letter": "K",
+   "name": "Greens",
+   "votes": 21610,
+   "swing": 3,
+   "quotas": 0.6,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Animal Justice",
+   "votes": 6343,
+   "swing": 1.4,
+   "quotas": 0.18,
+   "seats_won": 0
+  },
+  {
+   "letter": "L",
+   "name": "Legalise Cannabis",
+   "votes": 4573,
+   "swing": -2.6,
+   "quotas": 0.13,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Shooters Fishers",
+   "votes": 4385,
+   "swing": -3.1,
+   "quotas": 0.12,
+   "seats_won": 0
+  },
+  {
+   "letter": "D",
+   "name": "Family First",
+   "votes": 3757,
+   "swing": 0.1,
+   "quotas": 0.1,
+   "seats_won": 0
+  },
+  {
+   "letter": "M",
+   "name": "Victorian Socialists",
+   "votes": 3732,
+   "swing": 1.3,
+   "quotas": 0.1,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Sustainable Australia",
+   "votes": 2189,
+   "swing": 0.7,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Group B - Kate White",
+   "votes": 1549,
+   "swing": null,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "A",
+   "name": "Citizens",
+   "votes": 1273,
+   "swing": null,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "F",
+   "name": "Democratic Labour",
+   "votes": 1047,
+   "swing": -1,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "UG",
+   "name": "Ungrouped",
+   "votes": 117,
+   "swing": null,
+   "quotas": 0,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "One Nation",
+   "name": "Rikkie-Lee Tyrrell",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Liberal",
+   "name": "Steve Brooks",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "One Nation",
+   "name": "Athol Thomas",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Nationals",
+   "name": "Gaelle Broad",
+   "status": "likely",
+   "label": "Likely"
+  }
+ ]
+}

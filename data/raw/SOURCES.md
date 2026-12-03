@@ -61,3 +61,12 @@ Always check the "State Election 20xx" header inside a blob file before using it
 | Local path | URL | Downloaded | Notes |
 |---|---|---|---|
 | `2026/lc_html/{region}/summary.html` | `https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/{Region}-Region-results` | see `2026/lc_html/_manifest.json` | Region summary pages: first preferences by group (above/below the line), indicative quota. Provisional: 26–43% of enrolled voters counted at 3 Dec 2026 18:45 AEDT. The VEC's LC spreadsheets (distribution of preferences, votes received) were still "No downloads available yet". Re-fetch with `npm run fetch:lc`. |
+
+## 2026 Legislative Council: ABC News (preferred source for the upper house)
+
+| Local path | URL | Downloaded | Notes |
+|---|---|---|---|
+| `2026/abc_lc/{region}.json` | `https://www.abc.net.au/news/elections/vic/2026/guide/results-{wmet,nmet,neme,smet,seme,wvic,nvic,evic}` | `fetched_at` inside each file | **Facts extracted from the ABC page** by `scripts/lib/abc-lc.mjs`: votes and quotas by group, seats won per group, named members marked "won" or "likely", % counted, formal/informal/enrolment. Commentary is not kept. The "won"/"likely" labels are **the ABC's own projections**, not official results. No above/below-the-line split is published. |
+| `2026/abc_lc_html/{region}.html` | same | same | The pages as downloaded. **Not committed** (`.gitignore`): ABC content is © ABC and is not licensed CC BY. |
+
+**Licence:** unlike VEC and Vicmap data (CC BY 4.0), ABC News content is © Australian Broadcasting Corporation. This site republishes only extracted figures and names with attribution. Check the ABC's terms before public use, or ask the ABC for permission, and remove this source if it is not permitted. The VEC region pages (`2026/lc_html/`) remain as a fallback if the ABC files are removed.

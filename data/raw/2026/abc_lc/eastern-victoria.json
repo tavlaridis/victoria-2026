@@ -1,0 +1,127 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-evic",
+ "fetched_at": "2026-12-03T08:31:21.059Z",
+ "abc_updated": "7:00pm, 3 Dec",
+ "counted_pct": 37.1,
+ "seats": 5,
+ "formal": 209980,
+ "informal": 6566,
+ "enrolment": 583167,
+ "quota": 34997,
+ "groups": [
+  {
+   "letter": "C",
+   "name": "Liberal/National",
+   "votes": 71820,
+   "swing": -2.2,
+   "quotas": 2.05,
+   "seats_won": 2
+  },
+  {
+   "letter": "B",
+   "name": "One Nation",
+   "votes": 64964,
+   "swing": 27.4,
+   "quotas": 1.86,
+   "seats_won": 2
+  },
+  {
+   "letter": "K",
+   "name": "Greens",
+   "votes": 25203,
+   "swing": 4,
+   "quotas": 0.72,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Labor",
+   "votes": 24857,
+   "swing": -14.7,
+   "quotas": 0.71,
+   "seats_won": 0
+  },
+  {
+   "letter": "D",
+   "name": "Legalise Cannabis",
+   "votes": 5714,
+   "swing": -1.4,
+   "quotas": 0.16,
+   "seats_won": 0
+  },
+  {
+   "letter": "A",
+   "name": "Victorian Socialists",
+   "votes": 5091,
+   "swing": 1.9,
+   "quotas": 0.15,
+   "seats_won": 0
+  },
+  {
+   "letter": "F",
+   "name": "Animal Justice",
+   "votes": 3702,
+   "swing": 0,
+   "quotas": 0.11,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Shooters Fishers",
+   "votes": 2946,
+   "swing": -1.6,
+   "quotas": 0.08,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Democratic Labour",
+   "votes": 2142,
+   "swing": -2.8,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "H",
+   "name": "Sustainable Australia",
+   "votes": 1960,
+   "swing": 0.6,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Group J - Ant Pitt",
+   "votes": 1581,
+   "swing": null,
+   "quotas": 0.05,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "Renee Heath",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Clay Esler",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Nationals",
+   "name": "Melina Bath",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Neil Davison",
+   "status": "likely",
+   "label": "Likely"
+  }
+ ]
+}

@@ -30,7 +30,7 @@ The count is provisional until the writs are returned (on or before 19 December 
    ```
    - The VEC's per-district XLS links returned 404 on 3 Dec 2026, so the fetcher stores the official HTML pages. If the XLS files start working, download them into `data/raw/2026/` and note it in `SOURCES.md`.
    - If the VEC publishes more three-candidate-preferred spreadsheets (linked from a district page), save them as `data/raw/2026/vec_files/3cp_<district>_2026.xlsx` and add the district to `THREE_CP` in `scripts/build/la-2026.mjs`.
-2. **Upper house results (2026).** When the VEC publishes the region files, download each region's
+2. **Upper house results (2026).** The site uses ABC News' region pages: run `npm run fetch:abc-lc` (extracts facts into `data/raw/2026/abc_lc/*.json`; the ABC page copies are git-ignored). The VEC's own region pages are a fallback (`npm run fetch:lc`). When the VEC publishes the region files, download each region's
    *Votes Received* and *Distribution of Preferences* XLS into `data/raw/2026/lc/`, using the 2022 file names:
    `"<Region> Region-Votes Received.xls"` and `"<Region> Region-Distribution of Preferences.xls"`.
    - The VEC file store reuses names across elections. The build refuses a file whose header doesn't say "State Election 2026".

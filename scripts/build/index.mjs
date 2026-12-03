@@ -238,6 +238,10 @@ const state = {
     counted_pct_of_enrolment: r.y2026?.counted_pct_of_enrolment ?? null, last_updated: r.y2026?.last_updated ?? null,
     elected2022: r.y2022?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [],
     elected2026: r.y2026?.elected.map((e) => ({ name: e.name, code: e.code, party: e.party })) ?? [],
+    // ABC News projections (not official): members marked won or likely, and seats still in doubt
+    projected2026: r.y2026?.projected ?? [],
+    in_doubt2026: r.y2026?.in_doubt ?? null,
+    source2026: r.y2026?.source ?? (r.y2026 ? 'vec' : null),
     // Greens and Victorian Socialists first preferences, 2026 v 2022
     minor: Object.fromEntries(['GRN', 'VS'].map((k) => {
       const pick = (y) => { const g = y?.groups.find((x) => x.key === k); return g ? { votes: g.votes, pct: g.pct, quotas: g.quotas } : null; };

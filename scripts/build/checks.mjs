@@ -113,15 +113,29 @@ export function runChecks({ n26, o22, stateIdx, lc, districts, outDir }) {
   for (const r of lc) for (const y of [r.y2022, r.y2026].filter(Boolean)) {
     const sum = y.groups.reduce((a, g) => a + g.votes, 0);
     if (sum !== y.formal) badL.push(`${y.year} ${r.slug}: groups ${sum} ≠ formal ${y.formal}`);
-    if (y.atl + y.btl !== y.formal) badL.push(`${y.year} ${r.slug}: ATL+BTL ≠ formal`);
+    if (y.atl != null && y.atl + y.btl !== y.formal) badL.push(`${y.year} ${r.slug}: ATL+BTL ≠ formal`);
     if (y.quota_vec != null && y.quota !== y.quota_vec) badL.push(`${y.year} ${r.slug}: quota ${y.quota} ≠ VEC ${y.quota_vec}`);
     if (y.dop_formal != null && y.dop_formal !== y.formal) badL.push(`${y.year} ${r.slug}: count-sheet formal ≠ votes received`);
     if (y.distribution_status === 'complete' && y.elected.length !== 5) badL.push(`${y.year} ${r.slug}: ${y.elected.length} elected`);
   }
   check('LC: group votes, ATL+BTL, quota and 5 elected reconcile with VEC files', !badL.length, badL.join('; '));
   const q26 = [];
-  for (const r of lc) for (const g of r.y2026?.groups ?? []) if (g.vec_quotas != null && Math.abs(g.quotas - g.vec_quotas) > 0.011) q26.push(`${r.slug} ${g.party}: ${g.quotas} vs VEC ${g.vec_quotas}`);
-  check('LC 2026: our quota figures match the VEC "indicative quota" column', !q26.length, q26.slice(0, 4).join('; '));
+  for (const r of lc) {
+    const y = r.y2026;
+    if (!y) continue;
+    if (y.quota_abc != null && Math.abs(y.quota - y.quota_abc) > 1) q26.push(`${r.slug}: quota ${y.quota} vs ABC ${y.quota_abc}`);
+    for (const g of y.groups) {
+      const ref = g.vec_quotas ?? g.abc_quotas;
+      if (ref != null && Math.abs(g.quotas - ref) > 0.011) q26.push(`${r.slug} ${g.party}: ${g.quotas} vs source ${ref}`);
+    }
+    // ABC's seats-won per group must agree with its named members (won + likely)
+    if (y.projected) {
+      const seatsFromGroups = y.groups.reduce((a, g) => a + (g.abc_seats ?? 0), 0);
+      if (seatsFromGroups !== y.projected.length) q26.push(`${r.slug}: ABC group seats ${seatsFromGroups} ≠ named members ${y.projected.length}`);
+      if (y.projected.length + y.in_doubt !== 5) q26.push(`${r.slug}: projected + in doubt ≠ 5`);
+    }
+  }
+  check('LC 2026: quotas match the source, and ABC seats agree with named members', !q26.length, q26.slice(0, 5).join('; '));
   check('LC 2026: region results published', lc.every((r) => r.y2026), 'Some regions have no 2026 data');
   check('LC 2026: distribution of preferences and elected members published', lc.every((r) => r.y2026?.distribution_status === 'complete'), 'Only provisional first preferences so far (VEC declarations due 16–18 Dec 2026)', 'warn');
   return res;

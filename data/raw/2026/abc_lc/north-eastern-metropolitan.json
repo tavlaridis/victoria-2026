@@ -1,0 +1,141 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-neme",
+ "fetched_at": "2026-12-03T08:31:14.762Z",
+ "abc_updated": "7:00pm, 3 Dec",
+ "counted_pct": 38.4,
+ "seats": 5,
+ "formal": 211706,
+ "informal": 6070,
+ "enrolment": 566998,
+ "quota": 35285,
+ "groups": [
+  {
+   "letter": "H",
+   "name": "Liberal/National",
+   "votes": 84304,
+   "swing": 9.5,
+   "quotas": 2.39,
+   "seats_won": 2
+  },
+  {
+   "letter": "C",
+   "name": "Labor",
+   "votes": 40653,
+   "swing": -14.5,
+   "quotas": 1.15,
+   "seats_won": 1
+  },
+  {
+   "letter": "K",
+   "name": "Greens",
+   "votes": 32900,
+   "swing": 5.2,
+   "quotas": 0.93,
+   "seats_won": 1
+  },
+  {
+   "letter": "G",
+   "name": "One Nation",
+   "votes": 30441,
+   "swing": 13.1,
+   "quotas": 0.86,
+   "seats_won": 1
+  },
+  {
+   "letter": "B",
+   "name": "Victorian Socialists",
+   "votes": 7092,
+   "swing": 2.8,
+   "quotas": 0.2,
+   "seats_won": 0
+  },
+  {
+   "letter": "A",
+   "name": "Legalise Cannabis",
+   "votes": 5572,
+   "swing": -0.6,
+   "quotas": 0.16,
+   "seats_won": 0
+  },
+  {
+   "letter": "F",
+   "name": "Family First",
+   "votes": 3819,
+   "swing": -0.3,
+   "quotas": 0.11,
+   "seats_won": 0
+  },
+  {
+   "letter": "D",
+   "name": "Sustainable Australia",
+   "votes": 2151,
+   "swing": 0.6,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "E",
+   "name": "Democratic Labour",
+   "votes": 1511,
+   "swing": -4.5,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "L",
+   "name": "Australian Democrats",
+   "votes": 1377,
+   "swing": null,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Libertarian",
+   "votes": 1059,
+   "swing": -3.7,
+   "quotas": 0.03,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Group J - Wai Man Raymond Chow",
+   "votes": 827,
+   "swing": null,
+   "quotas": 0.02,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Liberal",
+   "name": "Richard Welch",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Labor",
+   "name": "Ryan Batchelor",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Greens",
+   "name": "Aiv Puglielli",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Natalie Adams",
+   "status": "won",
+   "label": "Won"
+  },
+  {
+   "party": "Liberal",
+   "name": "Deirdre Diamante",
+   "status": "won",
+   "label": "Won"
+  }
+ ]
+}

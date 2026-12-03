@@ -1,5 +1,6 @@
 <script>
-  // Hemicycle of `total` seats. `members`: [{ code, party }] in any order; grouped left-to-right by SEAT_ORDER.
+  // Hemicycle of `total` seats. `members`: [{ code, party, likely? }], grouped left-to-right by SEAT_ORDER.
+  // Likely (projected but not certain) seats are drawn lighter with a dashed ring; unfilled seats are hollow.
   import { COLORS, SEAT_ORDER } from '#lib/parties.js';
   let { members = [], total = 40, title } = $props();
   const ROWS = 4;
@@ -19,16 +20,24 @@
     return pts.sort((p, q) => q.a - p.a);
   });
   const ordered = $derived(
-    [...members].sort((a, b) => SEAT_ORDER.indexOf(a.code) - SEAT_ORDER.indexOf(b.code) || String(a.party).localeCompare(String(b.party)))
+    [...members].sort((a, b) => SEAT_ORDER.indexOf(a.code) - SEAT_ORDER.indexOf(b.code) || Number(!!a.likely) - Number(!!b.likely) || String(a.party).localeCompare(String(b.party)))
   );
+  const nLikely = $derived(members.filter((m) => m.likely).length);
 </script>
 
 <figure class="chamber">
-  <svg viewBox="0 0 {W} {H}" role="img" aria-label="{title}: {members.length} of {total} seats filled">
+  <svg viewBox="0 0 {W} {H}" role="img" aria-label="{title}: {members.length} of {total} seats filled{nLikely ? `, ${nLikely} of them likely rather than won` : ''}">
     {#each seats as p, i}
       {@const m = ordered[i]}
-      <circle cx={p.x} cy={p.y} r="8.2" fill={m ? COLORS[m.code] : '#fff'} stroke={m ? '#fff' : '#bdbdbd'} stroke-width={m ? 2 : 1.2} stroke-dasharray={m ? '' : '2 2'}>
-        <title>{m ? m.party : 'Not yet declared'}</title>
+      <circle
+        cx={p.x} cy={p.y} r="8.2"
+        fill={m ? COLORS[m.code] : '#fff'}
+        fill-opacity={m?.likely ? 0.45 : 1}
+        stroke={m ? (m.likely ? COLORS[m.code] : '#fff') : '#bdbdbd'}
+        stroke-width={m ? (m.likely ? 1.6 : 2) : 1.2}
+        stroke-dasharray={m ? (m.likely ? '2.5 2' : '') : '2 2'}
+      >
+        <title>{m ? `${m.party}${m.likely ? ' (likely)' : ''}` : 'Not yet determined'}</title>
       </circle>
     {/each}
     <text x={cx} y={cy - 8} text-anchor="middle" class="t">{members.length ? members.length : '—'}</text>

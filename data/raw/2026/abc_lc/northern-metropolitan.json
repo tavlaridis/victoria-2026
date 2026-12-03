@@ -1,0 +1,151 @@
+{
+ "source": "https://www.abc.net.au/news/elections/vic/2026/guide/results-nmet",
+ "fetched_at": "2026-12-03T08:31:13.533Z",
+ "abc_updated": "7:10pm, 3 Dec",
+ "counted_pct": 32.5,
+ "seats": 5,
+ "formal": 190222,
+ "informal": 7916,
+ "enrolment": 610433,
+ "quota": 31704,
+ "groups": [
+  {
+   "letter": "D",
+   "name": "Greens",
+   "votes": 47180,
+   "swing": 6.2,
+   "quotas": 1.49,
+   "seats_won": 1
+  },
+  {
+   "letter": "C",
+   "name": "Liberal/National",
+   "votes": 43061,
+   "swing": 3.8,
+   "quotas": 1.36,
+   "seats_won": 1
+  },
+  {
+   "letter": "K",
+   "name": "Labor",
+   "votes": 36921,
+   "swing": -14,
+   "quotas": 1.16,
+   "seats_won": 1
+  },
+  {
+   "letter": "E",
+   "name": "One Nation",
+   "votes": 26302,
+   "swing": 12.9,
+   "quotas": 0.83,
+   "seats_won": 1
+  },
+  {
+   "letter": "L",
+   "name": "Victorian Socialists",
+   "votes": 18177,
+   "swing": 4.8,
+   "quotas": 0.57,
+   "seats_won": 0
+  },
+  {
+   "letter": "A",
+   "name": "Legalise Cannabis",
+   "votes": 6038,
+   "swing": 0.1,
+   "quotas": 0.19,
+   "seats_won": 0
+  },
+  {
+   "letter": "H",
+   "name": "Democratic Labour",
+   "votes": 2869,
+   "swing": -3.3,
+   "quotas": 0.09,
+   "seats_won": 0
+  },
+  {
+   "letter": "M",
+   "name": "Family First",
+   "votes": 2313,
+   "swing": -1.4,
+   "quotas": 0.07,
+   "seats_won": 0
+  },
+  {
+   "letter": "J",
+   "name": "Group J - Bassima Hawli",
+   "votes": 2310,
+   "swing": null,
+   "quotas": 0.07,
+   "seats_won": 0
+  },
+  {
+   "letter": "F",
+   "name": "Sustainable Australia",
+   "votes": 1754,
+   "swing": 0.6,
+   "quotas": 0.06,
+   "seats_won": 0
+  },
+  {
+   "letter": "I",
+   "name": "Australian Democrats",
+   "votes": 1372,
+   "swing": null,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "G",
+   "name": "Socialist Alliance",
+   "votes": 1339,
+   "swing": null,
+   "quotas": 0.04,
+   "seats_won": 0
+  },
+  {
+   "letter": "B",
+   "name": "Group B - Morgan Peach",
+   "votes": 523,
+   "swing": null,
+   "quotas": 0.02,
+   "seats_won": 0
+  },
+  {
+   "letter": "UG",
+   "name": "Ungrouped",
+   "votes": 63,
+   "swing": null,
+   "quotas": 0,
+   "seats_won": 0
+  }
+ ],
+ "members": [
+  {
+   "party": "Greens",
+   "name": "Anasina Gray-Barberio",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Liberal",
+   "name": "Evan Mulholland",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "Labor",
+   "name": "Sheena Watt",
+   "status": "won",
+   "label": "Re-elected"
+  },
+  {
+   "party": "One Nation",
+   "name": "Mark Nicholson",
+   "status": "likely",
+   "label": "Likely"
+  }
+ ]
+}
