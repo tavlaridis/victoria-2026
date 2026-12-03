@@ -80,3 +80,22 @@ A running log. Newest items at the bottom of each section.
    instead. These are labelled "vs 2022 early votes in district" in the UI and `match_method = district_early`.
 4. **Coordinates:** reuse VEC 2022 lat/long where the venue/address matches. Geocode the rest with Vicmap Address (WFS,
    CC BY 4.0). `data/raw/geocode/manual_overrides.csv` wins over both.
+
+## Phase 1 findings
+
+- **2022 Pakenham:** the VEC's published 2CP by voting centre has LIB ahead (19,558 v 19,468), but the final distribution
+  elected ALP (19,587 v 19,280, per the VEC 2PP file). The 2CP-by-VC table is the *indicative* count. So booth-level
+  2022 2PP comes from the indicative count, while the district 2PP baseline comes from the VEC 2PP file (final). Booth
+  2PP values in a district therefore need not average exactly to the district figure.
+- **2026 leaders** are the leading candidate on the VEC's provisional 2CP. They are labelled "leading" and never "won"
+  until the VEC shows a successful candidate.
+- **Party swings where a party did not stand in one year** (e.g. One Nation in most 2022 seats; ALP/NAT in Narracan's
+  2023 supplementary) are computed from zero and flagged via `primaries.contested` ([2022, 2026] booleans). If a
+  party stood in neither year, there is no swing.
+- **Geocoding outcome:** 1,342 VEC 2022 coordinates, 213 exact Vicmap addresses, 79 nearest house number on the same
+  road, 7 road intersections, 13 approximate (middle of the street, flagged `ap=1`), 7 unlocated (listed in
+  `data/processed/unlocated_venues.csv`; add them to `data/raw/geocode/manual_overrides.csv`).
+- **297 booth rows sit outside their row's district.** These are joint voting centres and out-of-district EVCs taking
+  votes for a neighbouring district. This is expected and the arrow is still drawn at the venue.
+- **LC regions layer** is dissolved from the simplified district layer (not the separate council file), so region
+  and district borders coincide exactly. Regions are unions of districts in Victoria.

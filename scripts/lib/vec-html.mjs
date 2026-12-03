@@ -109,17 +109,51 @@ export function parseSummary(html) {
     const m = text.match(re);
     return m ? Number(m[1].replace(/,/g, '')) : null;
   };
+  // <h3>Elected member|Successful candidate</h3><p><b>NAME</b><br/><em>PARTY</em></p>
+  const em = html.match(/(?:Elected member|Successful candidate)\s*<\/h\d>\s*<p[^>]*>\s*<b>([\s\S]*?)<\/b>(?:\s*<br\s*\/?>\s*<em>([\s\S]*?)<\/em>)?/i);
   const updated = text.match(/Last updated:\s*([A-Za-z]+, \d+ [A-Za-z]+ \d{4} [\d:]+)/)?.[1] ?? null;
   return {
     last_updated: updated,
     provisional: /Provisional results/i.test(text),
-    enrolment: grab(/Total enrolled voters:\s*([\d,]+)/i) ?? grab(/ENROLMENT:?\s*([\d,]+)/i),
+    enrolment: grab(/Total enrolled voters:\s*([\d,]+)/i) ?? grab(/Total enrolment as at close of rolls:\s*([\d,]+)/i),
     formal: grab(/Formal votes:\s*([\d,]+)/i),
     informal: grab(/Informal votes:\s*([\d,]+)/i),
     total: grab(/Total votes:\s*([\d,]+)/i),
-    elected: text.match(/(?:Elected member|Successful candidate)\s+([A-Z'’\- ]+, [A-Za-z'’\- ]+?)\s{0,2}(?=[A-Z][a-z])/)?.[1] ?? null,
+    elected: em ? decode(em[1]) : null,
+    elected_party: em && em[2] ? decode(em[2]) : null,
     text
   };
 }
 
 export { decode, num };
+
+/** Statewide LA totals page (2026 "District results" index). */
+export function parseStateIndex(html) {
+  const text = decode(html.replace(/<script[\s\S]*?<\/script>/gi, ''));
+  const g = (re) => { const m = text.match(re); return m ? Number(m[1].replace(/,/g, '')) : null; };
+  const t = tables(html).find((x) => x.body.some((r) => /^Total$/i.test(decode(r[0] ?? ''))));
+  const parties = t ? t.body.map((r) => ({ party: decode(r[0]), votes: num(r[1]) })).filter((r) => r.party && !/^Total$/i.test(r.party)) : [];
+  return {
+    last_updated: text.match(/Last updated:\s*([A-Za-z]+, \d+ [A-Za-z]+ \d{4} [\d:]+)/)?.[1] ?? null,
+    enrolment: g(/Total voters enrolled as at close of roll\s*([\d,]+)/i),
+    formal: g(/Total formal votes\s*([\d,]+)/i),
+    informal: g(/Total informal votes\s*([\d,]+)/i),
+    total: g(/Total votes counted\s*([\d,]+)/i),
+    recheck_note: /reflect the recheck count progress/i.test(text),
+    declared: g(/Declared \/ Final\s*(\d+)/i),
+    parties
+  };
+}
+
+/** VEC by-election timeline: [{year, date, district, kind, url}] */
+export function parseByElections(html) {
+  const out = [];
+  const re = /<a[^>]*href="([^"]+)"[^>]*>\s*([A-Za-z' -]+?) District (by-election|supplementary election)\s*<\/a>/gi;
+  for (const m of html.matchAll(re)) {
+    const before = html.slice(Math.max(0, m.index - 1500), m.index);
+    const date = [...before.matchAll(/<td[^>]*>\s*([^<]*\d[^<]*)<\/td>/gi)].pop()?.[1].trim() ?? null;
+    const yearHdr = [...html.slice(0, m.index).matchAll(/>\s*(20\d\d)\s*</g)].pop()?.[1] ?? null;
+    out.push({ district: m[2].trim(), kind: m[3].toLowerCase(), date, year: yearHdr ? +yearHdr : null, url: m[1].startsWith('http') ? m[1] : 'https://www.vec.vic.gov.au' + m[1] });
+  }
+  return out;
+}

@@ -1,16 +1,24 @@
 {
   "name": "vic2026",
   "version": "1.0.0",
-  "description": "",
+  "description": "Victorian state election 2026: booth swing map and upper house results",
   "scripts": {
-    "fetch:vec": "node scripts/fetch/fetch-vec-html.mjs"
+    "fetch:vec": "node scripts/fetch/fetch-vec-html.mjs 2026",
+    "fetch:vec2022": "node scripts/fetch/fetch-vec-html.mjs 2022",
+    "fetch:geocode": "node scripts/fetch/geocode-vicmap.mjs",
+    "data": "node scripts/build/index.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "mapshaper": "^0.8.17",
+    "polylabel": "^2.1.0"
+  }
 }

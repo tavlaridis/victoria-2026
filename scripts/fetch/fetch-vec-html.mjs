@@ -41,6 +41,8 @@ const slugOf = (href) =>
   href.split('/').pop().replace(/-district-results$/i, '').toLowerCase();
 
 const index = await get(BASE + INDEX[year]);
+fs.mkdirSync(outRoot, { recursive: true });
+if (!only.length) fs.writeFileSync(path.join(outRoot, '_index.html'), index); // statewide totals page
 const districts = [...new Set([...index.matchAll(DISTRICT_LINK[year])].map((m) => m[1]))];
 console.log(`${year}: ${districts.length} district pages found`);
 
@@ -72,7 +74,7 @@ for (const href of districts) {
   await sleep(DELAY_MS);
 }
 
-fs.writeFileSync(
+if (!only.length) fs.writeFileSync(
   path.join(outRoot, '_manifest.json'),
-  JSON.stringify({ fetched_at: new Date().toISOString(), year, districts: manifest }, null, 1)
+  JSON.stringify({ fetched_at: new Date().toISOString(), year, index_url: BASE + INDEX[year], districts: manifest }, null, 1)
 );
