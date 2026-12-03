@@ -1,0 +1,16 @@
+{
+  "name": "vic2026",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "fetch:vec": "node scripts/fetch/fetch-vec-html.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "private": true
+}

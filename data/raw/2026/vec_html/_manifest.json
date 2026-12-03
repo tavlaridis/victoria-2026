@@ -1,0 +1,1486 @@
+{
+ "fetched_at": "2026-12-03T00:22:23.029Z",
+ "year": "2026",
+ "districts": [
+  {
+   "slug": "albert-park",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results/Albert-Park-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Albert-Park-District-results/Albert-Park-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ashwood",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results/Ashwood-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ashwood-District-results/Ashwood-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bass",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results/Bass-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bass-District-results/Bass-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bayswater",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results/Bayswater-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bayswater-District-results/Bayswater-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bellarine",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results/Bellarine-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bellarine-District-results/Bellarine-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "benambra",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results/Benambra-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Benambra-District-results/Benambra-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bendigo-east",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results/Bendigo-East-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-East-District-results/Bendigo-East-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bendigo-west",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results/Bendigo-West-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bendigo-West-District-results/Bendigo-West-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bentleigh",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results/Bentleigh-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bentleigh-District-results/Bentleigh-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "berwick",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results/Berwick-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Berwick-District-results/Berwick-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "box-hill",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results/Box-Hill-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Box-Hill-District-results/Box-Hill-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "brighton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results/Brighton-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brighton-District-results/Brighton-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "broadmeadows",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results/Broadmeadows-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Broadmeadows-District-results/Broadmeadows-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "brunswick",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results/Brunswick-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Brunswick-District-results/Brunswick-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bulleen",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results/Bulleen-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bulleen-District-results/Bulleen-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bundoora",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results/Bundoora-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Bundoora-District-results/Bundoora-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "carrum",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results/Carrum-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Carrum-District-results/Carrum-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "caulfield",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Caulfield-District-results/Caulfield-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "clarinda",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Clarinda-District-results/Clarinda-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "cranbourne",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results/Cranbourne-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Cranbourne-District-results/Cranbourne-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "croydon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results/Croydon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Croydon-District-results/Croydon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "dandenong",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results/Dandenong-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Dandenong-District-results/Dandenong-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eildon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results/Eildon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eildon-District-results/Eildon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eltham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eltham-District-results/Eltham-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "essendon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results/Essendon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Essendon-District-results/Essendon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eureka",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results/Eureka-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Eureka-District-results/Eureka-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "euroa",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Euroa-District-results/Euroa-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "evelyn",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Evelyn-District-results/Evelyn-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "footscray",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results/Footscray-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Footscray-District-results/Footscray-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "frankston",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results/Frankston-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Frankston-District-results/Frankston-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "geelong",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Geelong-District-results/Geelong-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "gippsland-east",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results/Gippsland-East-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-East-District-results/Gippsland-East-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "gippsland-south",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results/Gippsland-South-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Gippsland-South-District-results/Gippsland-South-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "glen-waverley",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results/Glen-Waverley-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Glen-Waverley-District-results/Glen-Waverley-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "greenvale",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Greenvale-District-results/Greenvale-District-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "hastings",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hastings-District-results/Hastings-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "hawthorn",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results/Hawthorn-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Hawthorn-District-results/Hawthorn-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ivanhoe",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ivanhoe-District-results/Ivanhoe-District-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kalkallo",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results/Kalkallo-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kalkallo-District-results/Kalkallo-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kew",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results/Kew-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kew-District-results/Kew-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kororoit",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results/Kororoit-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Kororoit-District-results/Kororoit-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "lara",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results/Lara-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lara-District-results/Lara-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "laverton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results/Laverton-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Laverton-District-results/Laverton-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "lowan",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results/Lowan-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Lowan-District-results/Lowan-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "macedon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results/Macedon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Macedon-District-results/Macedon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "malvern",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results/Malvern-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Malvern-District-results/Malvern-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "melbourne",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melbourne-District-results/Melbourne-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "melton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results/Melton-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Melton-District-results/Melton-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mildura",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mildura-District-results/Mildura-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mill-park",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results/Mill-Park-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mill-Park-District-results/Mill-Park-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "monbulk",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results/Monbulk-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Monbulk-District-results/Monbulk-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mordialloc",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results/Mordialloc-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mordialloc-District-results/Mordialloc-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mornington",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results/Mornington-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mornington-District-results/Mornington-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "morwell",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results/Morwell-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Morwell-District-results/Morwell-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mulgrave",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results/Mulgrave-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Mulgrave-District-results/Mulgrave-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "murray-plains",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Murray-Plains-District-results/Murray-Plains-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "narracan",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results/Narracan-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narracan-District-results/Narracan-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "narre-warren-north",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results/Narre-Warren-North-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-North-District-results/Narre-Warren-North-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "narre-warren-south",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results/Narre-Warren-South-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Narre-Warren-South-District-results/Narre-Warren-South-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "nepean",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results/Nepean-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Nepean-District-results/Nepean-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "niddrie",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results/Niddrie-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Niddrie-District-results/Niddrie-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "northcote",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results/Northcote-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Northcote-District-results/Northcote-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "oakleigh",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results/Oakleigh-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Oakleigh-District-results/Oakleigh-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ovens-valley",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results/Ovens-Valley-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ovens-Valley-District-results/Ovens-Valley-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "pakenham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results/Pakenham-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pakenham-District-results/Pakenham-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "pascoe-vale",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results/Pascoe-Vale-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Pascoe-Vale-District-results/Pascoe-Vale-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "point-cook",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results/Point-Cook-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Point-Cook-District-results/Point-Cook-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "polwarth",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results/Polwarth-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Polwarth-District-results/Polwarth-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "prahran",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results/Prahran-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Prahran-District-results/Prahran-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "preston",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results/Preston-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Preston-District-results/Preston-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "richmond",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results/Richmond-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Richmond-District-results/Richmond-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ringwood",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results/Ringwood-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ringwood-District-results/Ringwood-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ripon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results/Ripon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Ripon-District-results/Ripon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "rowville",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results/Rowville-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Rowville-District-results/Rowville-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sandringham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results/Sandringham-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sandringham-District-results/Sandringham-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "shepparton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results/Shepparton-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Shepparton-District-results/Shepparton-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "south-barwon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results/South-Barwon-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-Barwon-District-results/South-Barwon-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "south-west-coast",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results/South-West-Coast-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/South-West-Coast-District-results/South-West-Coast-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "st-albans",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results/St-Albans-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/St-Albans-District-results/St-Albans-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sunbury",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sunbury-District-results/Sunbury-District-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sydenham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results/Sydenham-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Sydenham-District-results/Sydenham-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "tarneit",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results/Tarneit-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Tarneit-District-results/Tarneit-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "thomastown",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results/Thomastown-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Thomastown-District-results/Thomastown-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "warrandyte",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results/Warrandyte-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Warrandyte-District-results/Warrandyte-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "wendouree",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results/Wendouree-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Wendouree-District-results/Wendouree-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "werribee",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results/Werribee-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Werribee-District-results/Werribee-2CP-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "williamstown",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Williamstown-District-results/Williamstown-District-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "yan-yean",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Yan-Yean-District-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Yan-Yean-District-results/Yan-Yean-District-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/Yan-Yean-District-results/Yan-Yean-2CP-results-by-voting-centre"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+[
+ {
+  "slug": "albert-park",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 18,
+  "evcs": 5
+ },
+ {
+  "slug": "ashwood",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 21,
+  "evcs": 4
+ },
+ {
+  "slug": "bass",
+  "pair": "ONP v LIB",
+  "classic": false,
+  "booths": 25,
+  "evcs": 3
+ },
+ {
+  "slug": "bayswater",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcs": 4
+ },
+ {
+  "slug": "bellarine",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcs": 5
+ },
+ {
+  "slug": "benambra",
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 24,
+  "evcs": 3
+ },
+ {
+  "slug": "bendigo-east",
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 28,
+  "evcs": 4
+ },
+ {
+  "slug": "bendigo-west",
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 22,
+  "evcs": 5
+ },
+ {
+  "slug": "bentleigh",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 20,
+  "evcs": 5
+ },
+ {
+  "slug": "berwick",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 19,
+  "evcs": 4
+ },
+ {
+  "slug": "box-hill",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 21,
+  "evcs": 5
+ },
+ {
+  "slug": "brighton",
+  "pair": "LIB v GRN",
+  "classic": false,
+  "booths": 15,
+  "evcs": 5
+ },
+ {
+  "slug": "broadmeadows",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 3
+ },
+ {
+  "slug": "brunswick",
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 20,
+  "evcs": 4
+ },
+ {
+  "slug": "bulleen",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 19,
+  "evcs": 5
+ },
+ {
+  "slug": "bundoora",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 18,
+  "evcs": 5
+ },
+ {
+  "slug": "carrum",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcs": 5
+ },
+ {
+  "slug": "caulfield",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 18,
+  "evcs": 5
+ },
+ {
+  "slug": "clarinda",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 23,
+  "evcs": 6
+ },
+ {
+  "slug": "cranbourne",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 3
+ },
+ {
+  "slug": "croydon",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 21,
+  "evcs": 5
+ },
+ {
+  "slug": "dandenong",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 21,
+  "evcs": 6
+ },
+ {
+  "slug": "eildon",
+  "pair": "LIB v ONP",
+  "classic": false,
+  "booths": 39,
+  "evcs": 4
+ },
+ {
+  "slug": "eltham",
+  "pair": "LIB v GRN",
+  "classic": false,
+  "booths": 18,
+  "evcs": 5
+ },
+ {
+  "slug": "essendon",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcs": 4
+ },
+ {
+  "slug": "eureka",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 28,
+  "evcs": 5
+ },
+ {
+  "slug": "euroa",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 33,
+  "evcs": 4
+ },
+ {
+  "slug": "evelyn",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 21,
+  "evcs": 6
+ },
+ {
+  "slug": "footscray",
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 16,
+  "evcs": 5
+ },
+ {
+  "slug": "frankston",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcs": 4
+ },
+ {
+  "slug": "geelong",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 24,
+  "evcs": 6
+ },
+ {
+  "slug": "gippsland-east",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 35,
+  "evcs": 4
+ },
+ {
+  "slug": "gippsland-south",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 41,
+  "evcs": 3
+ },
+ {
+  "slug": "glen-waverley",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 21,
+  "evcs": 5
+ },
+ {
+  "slug": "greenvale",
+  "pair": "NO 2CP PAGE",
+  "classic": false,
+  "booths": 15,
+  "evcs": 4
+ },
+ {
+  "slug": "hastings",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 16,
+  "evcs": 4
+ },
+ {
+  "slug": "hawthorn",
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 20,
+  "evcs": 3
+ },
+ {
+  "slug": "ivanhoe",
+  "pair": "NO 2CP PAGE",
+  "classic": false,
+  "booths": 16,
+  "evcs": 3
+ },
+ {
+  "slug": "kalkallo",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcs": 6
+ },
+ {
+  "slug": "kew",
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 19,
+  "evcs": 5
+ },
+ {
+  "slug": "kororoit",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcs": 6
+ },
+ {
+  "slug": "lara",
+  "pair": "ONP v ALP",
+  "classic": false,
+  "booths": 20,
+  "evcs": 5
+ },
+ {
+  "slug": "laverton",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 16,
+  "evcs": 6
+ },
+ {
+  "slug": "lowan",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 51,
+  "evcs": 4
+ },
+ {
+  "slug": "macedon",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 25,
+  "evcs": 3
+ },
+ {
+  "slug": "malvern",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 16,
+  "evcs": 3
+ },
+ {
+  "slug": "melbourne",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 15,
+  "evcs": 7
+ },
+ {
+  "slug": "melton",
+  "pair": "ALP v ONP",
+  "classic": false,
+  "booths": 14,
+  "evcs": 3
+ },
+ {
+  "slug": "mildura",
+  "pair": "ONP v NAT",
+  "classic": false,
+  "booths": 34,
+  "evcs": 3
+ },
+ {
+  "slug": "mill-park",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 14,
+  "evcs": 4
+ },
+ {
+  "slug": "monbulk",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 23,
+  "evcs": 4
+ },
+ {
+  "slug": "mordialloc",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 5
+ },
+ {
+  "slug": "mornington",
+  "pair": "LIB v IND",
+  "classic": false,
+  "booths": 13,
+  "evcs": 3
+ },
+ {
+  "slug": "morwell",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 20,
+  "evcs": 4
+ },
+ {
+  "slug": "mulgrave",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 19,
+  "evcs": 5
+ },
+ {
+  "slug": "murray-plains",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 36,
+  "evcs": 3
+ },
+ {
+  "slug": "narracan",
+  "pair": "LIB v ONP",
+  "classic": false,
+  "booths": 32,
+  "evcs": 4
+ },
+ {
+  "slug": "narre-warren-north",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcs": 5
+ },
+ {
+  "slug": "narre-warren-south",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcs": 5
+ },
+ {
+  "slug": "nepean",
+  "pair": "GRN v LIB",
+  "classic": false,
+  "booths": 12,
+  "evcs": 4
+ },
+ {
+  "slug": "niddrie",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcs": 4
+ },
+ {
+  "slug": "northcote",
+  "pair": "ALP v GRN",
+  "classic": false,
+  "booths": 18,
+  "evcs": 6
+ },
+ {
+  "slug": "oakleigh",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 24,
+  "evcs": 6
+ },
+ {
+  "slug": "ovens-valley",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 33,
+  "evcs": 3
+ },
+ {
+  "slug": "pakenham",
+  "pair": "LIB v ONP",
+  "classic": false,
+  "booths": 15,
+  "evcs": 5
+ },
+ {
+  "slug": "pascoe-vale",
+  "pair": "ALP v GRN",
+  "classic": false,
+  "booths": 22,
+  "evcs": 4
+ },
+ {
+  "slug": "point-cook",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 12,
+  "evcs": 5
+ },
+ {
+  "slug": "polwarth",
+  "pair": "LIB v GRN",
+  "classic": false,
+  "booths": 32,
+  "evcs": 3
+ },
+ {
+  "slug": "prahran",
+  "pair": "LIB v GRN",
+  "classic": false,
+  "booths": 20,
+  "evcs": 4
+ },
+ {
+  "slug": "preston",
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 19,
+  "evcs": 4
+ },
+ {
+  "slug": "richmond",
+  "pair": "ALP v GRN",
+  "classic": false,
+  "booths": 16,
+  "evcs": 5
+ },
+ {
+  "slug": "ringwood",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 23,
+  "evcs": 7
+ },
+ {
+  "slug": "ripon",
+  "pair": "ALP v ONP",
+  "classic": false,
+  "booths": 38,
+  "evcs": 5
+ },
+ {
+  "slug": "rowville",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcs": 5
+ },
+ {
+  "slug": "sandringham",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 5
+ },
+ {
+  "slug": "shepparton",
+  "pair": "NAT v ONP",
+  "classic": false,
+  "booths": 30,
+  "evcs": 4
+ },
+ {
+  "slug": "south-barwon",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 21,
+  "evcs": 6
+ },
+ {
+  "slug": "south-west-coast",
+  "pair": "ONP v LIB",
+  "classic": false,
+  "booths": 34,
+  "evcs": 3
+ },
+ {
+  "slug": "st-albans",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 13,
+  "evcs": 4
+ },
+ {
+  "slug": "sunbury",
+  "pair": "NO 2CP PAGE",
+  "classic": false,
+  "booths": 14,
+  "evcs": 5
+ },
+ {
+  "slug": "sydenham",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcs": 6
+ },
+ {
+  "slug": "tarneit",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcs": 4
+ },
+ {
+  "slug": "thomastown",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 3
+ },
+ {
+  "slug": "warrandyte",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 23,
+  "evcs": 6
+ },
+ {
+  "slug": "wendouree",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcs": 5
+ },
+ {
+  "slug": "werribee",
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcs": 4
+ },
+ {
+  "slug": "williamstown",
+  "pair": "NO 2CP PAGE",
+  "classic": false,
+  "booths": 19,
+  "evcs": 5
+ },
+ {
+  "slug": "yan-yean",
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcs": 7
+ }
+]

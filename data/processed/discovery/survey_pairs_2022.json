@@ -1,0 +1,611 @@
+{
+ "albert-park": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "ashwood": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bass": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 24,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bayswater": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 19,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bellarine": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "benambra": {
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 24,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bendigo-east": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 30,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bendigo-west": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 26,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bentleigh": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "berwick": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "box-hill": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 21,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "brighton": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "broadmeadows": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 18,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "brunswick": {
+  "pair": "ALP v GRN",
+  "classic": false,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bulleen": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "bundoora": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "carrum": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "caulfield": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "clarinda": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 20,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "cranbourne": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "croydon": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 19,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "dandenong": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "eildon": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 40,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "eltham": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "essendon": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "eureka": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 26,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "euroa": {
+  "pair": "ALP v NAT",
+  "classic": true,
+  "booths": 37,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "evelyn": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "footscray": {
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "frankston": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "geelong": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 26,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "gippsland-east": {
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 38,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "gippsland-south": {
+  "pair": "ALP v NAT",
+  "classic": true,
+  "booths": 46,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "glen-waverley": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 22,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "greenvale": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 11,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "hastings": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "hawthorn": {
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 20,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "ivanhoe": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "kalkallo": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 11,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "kew": {
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 19,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "kororoit": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "lara": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "laverton": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 12,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "lowan": {
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 53,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "macedon": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 27,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "malvern": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "melbourne": {
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 11,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "melton": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 11,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "mildura": {
+  "pair": "IND v NAT",
+  "classic": false,
+  "booths": 35,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "mill-park": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "monbulk": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 26,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "mordialloc": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "mornington": {
+  "pair": "IND v LIB",
+  "classic": false,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "morwell": {
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 20,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "mulgrave": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 20,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "murray-plains": {
+  "pair": "ALP v NAT",
+  "classic": true,
+  "booths": 40,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "narre-warren-north": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "narre-warren-south": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "nepean": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 18,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "niddrie": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 17,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "northcote": {
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "oakleigh": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 19,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "ovens-valley": {
+  "pair": "NAT v ALP",
+  "classic": true,
+  "booths": 33,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "pakenham": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 12,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "pascoe-vale": {
+  "pair": "ALP v GRN",
+  "classic": false,
+  "booths": 19,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "point-cook": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "polwarth": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 33,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "prahran": {
+  "pair": "LIB v GRN",
+  "classic": false,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "preston": {
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 20,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "richmond": {
+  "pair": "GRN v ALP",
+  "classic": false,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "ringwood": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 22,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "ripon": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 41,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "rowville": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 12,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "sandringham": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 18,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "shepparton": {
+  "pair": "LIB v IND",
+  "classic": false,
+  "booths": 29,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "south-barwon": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "south-west-coast": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 35,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "st-albans": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 15,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "sunbury": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 14,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "sydenham": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "tarneit": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "thomastown": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "warrandyte": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 21,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "wendouree": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 18,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "werribee": {
+  "pair": "ALP v LIB",
+  "classic": true,
+  "booths": 13,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "williamstown": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 16,
+  "evcRows": 0,
+  "earlyLump": 1
+ },
+ "yan-yean": {
+  "pair": "LIB v ALP",
+  "classic": true,
+  "booths": 11,
+  "evcRows": 0,
+  "earlyLump": 1
+ }
+}

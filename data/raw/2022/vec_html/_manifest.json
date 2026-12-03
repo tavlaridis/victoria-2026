@@ -1,0 +1,1793 @@
+{
+ "fetched_at": "2026-12-03T00:32:08.211Z",
+ "year": "2022",
+ "districts": [
+  {
+   "slug": "albert-park",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/albert-park-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/albert-park-district-results/albert-park-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/albert-park-district-results/albert-park-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/albert-park-district-results/albert-park-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ashwood",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ashwood-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ashwood-district-results/ashwood-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ashwood-district-results/ashwood-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ashwood-district-results/ashwood-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bass",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bass-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bass-district-results/bass-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bass-district-results/bass-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bass-district-results/bass-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bayswater",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bayswater-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bayswater-district-results/bayswater-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bayswater-district-results/bayswater-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bayswater-district-results/bayswater-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bellarine",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bellarine-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bellarine-district-results/bellarine-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bellarine-district-results/bellarine-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bellarine-district-results/bellarine-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "benambra",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/benambra-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/benambra-district-results/benambra-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/benambra-district-results/benambra-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/benambra-district-results/benambra-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bendigo-east",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-east-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-east-district-results/bendigo-east-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-east-district-results/bendigo-east-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-east-district-results/bendigo-east-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bendigo-west",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-west-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-west-district-results/bendigo-west-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-west-district-results/bendigo-west-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bendigo-west-district-results/bendigo-west-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bentleigh",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bentleigh-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bentleigh-district-results/bentleigh-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bentleigh-district-results/bentleigh-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bentleigh-district-results/bentleigh-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "berwick",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/berwick-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/berwick-district-results/berwick-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/berwick-district-results/berwick-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/berwick-district-results/berwick-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "box-hill",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/box-hill-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/box-hill-district-results/box-hill-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/box-hill-district-results/box-hill-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/box-hill-district-results/box-hill-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "brighton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brighton-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brighton-district-results/brighton-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brighton-district-results/brighton-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brighton-district-results/brighton-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "broadmeadows",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/broadmeadows-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/broadmeadows-district-results/broadmeadows-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/broadmeadows-district-results/broadmeadows-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/broadmeadows-district-results/broadmeadows-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "brunswick",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brunswick-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brunswick-district-results/brunswick-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brunswick-district-results/brunswick-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/brunswick-district-results/brunswick-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bulleen",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bulleen-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bulleen-district-results/bulleen-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bulleen-district-results/bulleen-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bulleen-district-results/bulleen-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "bundoora",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bundoora-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bundoora-district-results/bundoora-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bundoora-district-results/bundoora-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/bundoora-district-results/bundoora-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "carrum",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/carrum-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/carrum-district-results/carrum-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/carrum-district-results/carrum-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/carrum-district-results/carrum-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "caulfield",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/caulfield-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/caulfield-district-results/caulfield-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/caulfield-district-results/caulfield-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/caulfield-district-results/caulfield-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "clarinda",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/clarinda-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/clarinda-district-results/clarinda-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/clarinda-district-results/clarinda-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/clarinda-district-results/clarinda-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "cranbourne",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/cranbourne-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/cranbourne-district-results/cranbourne-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/cranbourne-district-results/cranbourne-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/cranbourne-district-results/cranbourne-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "croydon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/croydon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/croydon-district-results/croydon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/croydon-district-results/croydon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/croydon-district-results/croydon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "dandenong",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/dandenong-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/dandenong-district-results/dandenong-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/dandenong-district-results/dandenong-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eildon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eildon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eildon-district-results/eildon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eildon-district-results/eildon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eildon-district-results/eildon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eltham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eltham-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eltham-district-results/eltham-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eltham-district-results/eltham-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eltham-district-results/eltham-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "essendon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/essendon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/essendon-district-results/essendon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/essendon-district-results/essendon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/essendon-district-results/essendon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "eureka",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eureka-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eureka-district-results/eureka-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eureka-district-results/eureka-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/eureka-district-results/eureka-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "euroa",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/euroa-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/euroa-district-results/euroa-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/euroa-district-results/euroa-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/euroa-district-results/euroa-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "evelyn",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/evelyn-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/evelyn-district-results/evelyn-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/evelyn-district-results/evelyn-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/evelyn-district-results/evelyn-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "footscray",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/footscray-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/footscray-district-results/footscray-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/footscray-district-results/footscray-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/footscray-district-results/footscray-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "frankston",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/frankston-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/frankston-district-results/frankston-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/frankston-district-results/frankston-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/frankston-district-results/frankston-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "geelong",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/geelong-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/geelong-district-results/geelong-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/geelong-district-results/geelong-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/geelong-district-results/geelong-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "gippsland-east",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-east-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-east-district-results/gippsland-east-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-east-district-results/gippsland-east-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "gippsland-south",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-south-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-south-district-results/gippsland-south-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/gippsland-south-district-results/gippsland-south-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "glen-waverley",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/glen-waverley-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/glen-waverley-district-results/glen-waverley-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/glen-waverley-district-results/glen-waverley-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/glen-waverley-district-results/glen-waverley-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "greenvale",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/greenvale-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/greenvale-district-results/greenvale-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/greenvale-district-results/greenvale-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/greenvale-district-results/greenvale-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "hastings",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hastings-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hastings-district-results/hastings-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hastings-district-results/hastings-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hastings-district-results/hastings-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "hawthorn",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hawthorn-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hawthorn-district-results/hawthorn-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hawthorn-district-results/hawthorn-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/hawthorn-district-results/hawthorn-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ivanhoe",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ivanhoe-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ivanhoe-district-results/ivanhoe-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ivanhoe-district-results/ivanhoe-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ivanhoe-district-results/ivanhoe-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kalkallo",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kalkallo-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kalkallo-district-results/kalkallo-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kalkallo-district-results/kalkallo-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kew",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kew-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kew-district-results/kew-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kew-district-results/kew-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kew-district-results/kew-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "kororoit",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kororoit-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kororoit-district-results/kororoit-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kororoit-district-results/kororoit-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/kororoit-district-results/kororoit-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "lara",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lara-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lara-district-results/lara-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lara-district-results/lara-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lara-district-results/lara-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "laverton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/laverton-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/laverton-district-results/laverton-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/laverton-district-results/laverton-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/laverton-district-results/laverton-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "lowan",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lowan-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lowan-district-results/lowan-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/lowan-district-results/lowan-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "macedon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/macedon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/macedon-district-results/macedon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/macedon-district-results/macedon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/macedon-district-results/macedon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "malvern",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/malvern-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/malvern-district-results/malvern-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/malvern-district-results/malvern-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "melbourne",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melbourne-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melbourne-district-results/melbourne-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melbourne-district-results/melbourne-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melbourne-district-results/melbourne-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "melton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melton-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melton-district-results/melton-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melton-district-results/melton-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/melton-district-results/melton-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mildura",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mildura-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mildura-district-results/mildura-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mildura-district-results/mildura-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mildura-district-results/mildura-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mill-park",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mill-park-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mill-park-district-results/mill-park-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mill-park-district-results/mill-park-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mill-park-district-results/mill-park-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "monbulk",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/monbulk-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/monbulk-district-results/monbulk-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/monbulk-district-results/monbulk-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/monbulk-district-results/monbulk-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mordialloc",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mordialloc-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mordialloc-district-results/mordialloc-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mordialloc-district-results/mordialloc-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mordialloc-district-results/mordialloc-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mornington",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mornington-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mornington-district-results/mornington-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mornington-district-results/mornington-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mornington-district-results/mornington-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "morwell",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/morwell-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/morwell-district-results/morwell-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/morwell-district-results/morwell-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/morwell-district-results/morwell-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "mulgrave",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mulgrave-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mulgrave-district-results/mulgrave-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/mulgrave-district-results/mulgrave-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "murray-plains",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/murray-plains-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/murray-plains-district-results/murray-plains-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/murray-plains-district-results/murray-plains-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "narre-warren-north",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-north-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-north-district-results/narre-warren-north-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-north-district-results/narre-warren-north-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-north-district-results/narre-warren-north-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "narre-warren-south",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-south-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-south-district-results/narre-warren-south-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-south-district-results/narre-warren-south-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/narre-warren-south-district-results/narre-warren-south-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "nepean",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/nepean-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/nepean-district-results/nepean-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/nepean-district-results/nepean-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/nepean-district-results/nepean-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "niddrie",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/niddrie-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/niddrie-district-results/niddrie-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/niddrie-district-results/niddrie-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/niddrie-district-results/niddrie-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "northcote",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/northcote-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/northcote-district-results/northcote-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/northcote-district-results/northcote-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/northcote-district-results/northcote-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "oakleigh",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/oakleigh-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/oakleigh-district-results/oakleigh-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/oakleigh-district-results/oakleigh-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/oakleigh-district-results/oakleigh-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ovens-valley",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ovens-valley-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ovens-valley-district-results/ovens-valley-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ovens-valley-district-results/ovens-valley-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "pakenham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pakenham-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pakenham-district-results/pakenham-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pakenham-district-results/pakenham-results--distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pakenham-district-results/pakenham-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "pascoe-vale",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pascoe-vale-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pascoe-vale-district-results/pascoe-vale-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pascoe-vale-district-results/pascoe-vale-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/pascoe-vale-district-results/pascoe-vale-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "point-cook",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/point-cook-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/point-cook-district-results/point-cook-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/point-cook-district-results/point-cook-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/point-cook-district-results/point-cook-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "polwarth",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/polwarth-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/polwarth-district-results/polwarth-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/polwarth-district-results/polwarth-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/polwarth-district-results/polwarth-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "prahran",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/prahran-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/prahran-district-results/prahran-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/prahran-district-results/prahran-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/prahran-district-results/prahran-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "preston",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/preston-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/preston-district-results/preston-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/preston-district-results/preston-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/preston-district-results/preston-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "richmond",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/richmond-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/richmond-district-results/richmond-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/richmond-district-results/richmond-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/richmond-district-results/richmond-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ringwood",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ringwood-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ringwood-district-results/ringwood-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ringwood-district-results/ringwood-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ringwood-district-results/ringwood-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "ripon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ripon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ripon-district-results/ripon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ripon-district-results/ripon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/ripon-district-results/ripon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "rowville",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/rowville-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/rowville-district-results/rowville-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/rowville-district-results/rowville-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/rowville-district-results/rowville-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sandringham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sandringham-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sandringham-district-results/sandringham-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sandringham-district-results/sandringham-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sandringham-district-results/sandringham-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "shepparton",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/shepparton-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/shepparton-district-results/shepparton-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/shepparton-district-results/shepparton-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/shepparton-district-results/shepparton-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "south-barwon",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-barwon-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-barwon-district-results/south-barwon-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-barwon-district-results/south-barwon-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-barwon-district-results/south-barwon-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "south-west-coast",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-west-coast-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-west-coast-district-results/south-west-coast-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-west-coast-district-results/south-west-coast-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/south-west-coast-district-results/south-west-coast-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "st-albans",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/st-albans-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/st-albans-district-results/st-albans-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/st-albans-district-results/st-albans-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/st-albans-district-results/st-albans-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sunbury",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sunbury-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sunbury-district-results/sunbury-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sunbury-district-results/sunbury-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sunbury-district-results/sunbury-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "sydenham",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sydenham-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sydenham-district-results/sydenham-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sydenham-district-results/sydenham-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/sydenham-district-results/sydenham-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "tarneit",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/tarneit-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/tarneit-district-results/tarneit-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/tarneit-district-results/tarneit-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/tarneit-district-results/tarneit-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "thomastown",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/thomastown-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/thomastown-district-results/thomastown-district-results-by-voting-centre"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/thomastown-district-results/thomastown-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "warrandyte",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/warrandyte-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/warrandyte-district-results/warrandyte-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/warrandyte-district-results/warrandyte-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/warrandyte-district-results/warrandyte-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "wendouree",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/wendouree-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/wendouree-district-results/wendouree-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/wendouree-district-results/wendouree-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/wendouree-district-results/wendouree-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "werribee",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/werribee-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/werribee-district-results/werribee-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/werribee-district-results/werribee-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/werribee-district-results/werribee-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "williamstown",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/williamstown-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/williamstown-district-results/williamstown-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/williamstown-district-results/williamstown-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/williamstown-district-results/williamstown-2cp-results-by-voting-centre"
+    }
+   ]
+  },
+  {
+   "slug": "yan-yean",
+   "files": [
+    {
+     "kind": "summary",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/yan-yean-district-results"
+    },
+    {
+     "kind": "primary_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/yan-yean-district-results/yan-yean-district-results-by-voting-centre"
+    },
+    {
+     "kind": "distribution",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/yan-yean-district-results/yan-yean-results-distribution"
+    },
+    {
+     "kind": "ncp_by_vc",
+     "url": "https://www.vec.vic.gov.au/results/state-election-results/2022-state-election-results/results-by-district/yan-yean-district-results/yan-yean-2cp-results-by-voting-centre"
+    }
+   ]
+  }
+ ]
+}

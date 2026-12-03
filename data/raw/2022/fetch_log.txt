@@ -1,0 +1,88 @@
+2022: 87 district pages found
+  albert-park: summary, primary_by_vc, distribution, ncp_by_vc
+  ashwood: summary, primary_by_vc, distribution, ncp_by_vc
+  bass: summary, primary_by_vc, distribution, ncp_by_vc
+  bayswater: summary, primary_by_vc, distribution, ncp_by_vc
+  bellarine: summary, primary_by_vc, distribution, ncp_by_vc
+  benambra: summary, primary_by_vc, distribution, ncp_by_vc
+  bendigo-east: summary, primary_by_vc, distribution, ncp_by_vc
+  bendigo-west: summary, primary_by_vc, distribution, ncp_by_vc
+  bentleigh: summary, primary_by_vc, distribution, ncp_by_vc
+  berwick: summary, primary_by_vc, distribution, ncp_by_vc
+  box-hill: summary, primary_by_vc, distribution, ncp_by_vc
+  brighton: summary, primary_by_vc, distribution, ncp_by_vc
+  broadmeadows: summary, primary_by_vc, distribution, ncp_by_vc
+  brunswick: summary, primary_by_vc, distribution, ncp_by_vc
+  bulleen: summary, primary_by_vc, distribution, ncp_by_vc
+  bundoora: summary, primary_by_vc, distribution, ncp_by_vc
+  carrum: summary, primary_by_vc, distribution, ncp_by_vc
+  caulfield: summary, primary_by_vc, distribution, ncp_by_vc
+  clarinda: summary, primary_by_vc, distribution, ncp_by_vc
+  cranbourne: summary, primary_by_vc, distribution, ncp_by_vc
+  croydon: summary, primary_by_vc, distribution, ncp_by_vc
+  dandenong: summary, primary_by_vc, ncp_by_vc
+  eildon: summary, primary_by_vc, distribution, ncp_by_vc
+  eltham: summary, primary_by_vc, distribution, ncp_by_vc
+  essendon: summary, primary_by_vc, distribution, ncp_by_vc
+  eureka: summary, primary_by_vc, distribution, ncp_by_vc
+  euroa: summary, primary_by_vc, distribution, ncp_by_vc
+  evelyn: summary, primary_by_vc, distribution, ncp_by_vc
+  footscray: summary, primary_by_vc, distribution, ncp_by_vc
+  frankston: summary, primary_by_vc, distribution, ncp_by_vc
+  geelong: summary, primary_by_vc, distribution, ncp_by_vc
+  gippsland-east: summary, primary_by_vc, ncp_by_vc
+  gippsland-south: summary, primary_by_vc, ncp_by_vc
+  glen-waverley: summary, primary_by_vc, distribution, ncp_by_vc
+  greenvale: summary, primary_by_vc, distribution, ncp_by_vc
+  hastings: summary, primary_by_vc, distribution, ncp_by_vc
+  hawthorn: summary, primary_by_vc, distribution, ncp_by_vc
+  ivanhoe: summary, primary_by_vc, distribution, ncp_by_vc
+  kalkallo: summary, primary_by_vc, ncp_by_vc
+  kew: summary, primary_by_vc, distribution, ncp_by_vc
+  kororoit: summary, primary_by_vc, distribution, ncp_by_vc
+  lara: summary, primary_by_vc, distribution, ncp_by_vc
+  laverton: summary, primary_by_vc, distribution, ncp_by_vc
+  lowan: summary, primary_by_vc, ncp_by_vc
+  macedon: summary, primary_by_vc, distribution, ncp_by_vc
+  malvern: summary, primary_by_vc, ncp_by_vc
+  melbourne: summary, primary_by_vc, distribution, ncp_by_vc
+  melton: summary, primary_by_vc, distribution, ncp_by_vc
+  mildura: summary, primary_by_vc, distribution, ncp_by_vc
+  mill-park: summary, primary_by_vc, distribution, ncp_by_vc
+  monbulk: summary, primary_by_vc, distribution, ncp_by_vc
+  mordialloc: summary, primary_by_vc, distribution, ncp_by_vc
+  mornington: summary, primary_by_vc, distribution, ncp_by_vc
+  morwell: summary, primary_by_vc, distribution, ncp_by_vc
+  mulgrave: summary, primary_by_vc, ncp_by_vc
+  murray-plains: summary, primary_by_vc, ncp_by_vc
+  narre-warren-north: summary, primary_by_vc, distribution, ncp_by_vc
+  narre-warren-south: summary, primary_by_vc, distribution, ncp_by_vc
+  nepean: summary, primary_by_vc, distribution, ncp_by_vc
+  niddrie: summary, primary_by_vc, distribution, ncp_by_vc
+  northcote: summary, primary_by_vc, distribution, ncp_by_vc
+  oakleigh: summary, primary_by_vc, distribution, ncp_by_vc
+  ovens-valley: summary, primary_by_vc, ncp_by_vc
+  pakenham: summary, primary_by_vc, distribution, ncp_by_vc
+  pascoe-vale: summary, primary_by_vc, distribution, ncp_by_vc
+  point-cook: summary, primary_by_vc, distribution, ncp_by_vc
+  polwarth: summary, primary_by_vc, distribution, ncp_by_vc
+  prahran: summary, primary_by_vc, distribution, ncp_by_vc
+  preston: summary, primary_by_vc, distribution, ncp_by_vc
+  richmond: summary, primary_by_vc, distribution, ncp_by_vc
+  ringwood: summary, primary_by_vc, distribution, ncp_by_vc
+  ripon: summary, primary_by_vc, distribution, ncp_by_vc
+  rowville: summary, primary_by_vc, distribution, ncp_by_vc
+  sandringham: summary, primary_by_vc, distribution, ncp_by_vc
+  shepparton: summary, primary_by_vc, distribution, ncp_by_vc
+  south-barwon: summary, primary_by_vc, distribution, ncp_by_vc
+  south-west-coast: summary, primary_by_vc, distribution, ncp_by_vc
+  st-albans: summary, primary_by_vc, distribution, ncp_by_vc
+  sunbury: summary, primary_by_vc, distribution, ncp_by_vc
+  sydenham: summary, primary_by_vc, distribution, ncp_by_vc
+  tarneit: summary, primary_by_vc, distribution, ncp_by_vc
+  thomastown: summary, primary_by_vc, ncp_by_vc
+  warrandyte: summary, primary_by_vc, distribution, ncp_by_vc
+  wendouree: summary, primary_by_vc, distribution, ncp_by_vc
+  werribee: summary, primary_by_vc, distribution, ncp_by_vc
+  williamstown: summary, primary_by_vc, distribution, ncp_by_vc
+  yan-yean: summary, primary_by_vc, distribution, ncp_by_vc
