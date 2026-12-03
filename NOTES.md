@@ -68,3 +68,15 @@ A running log. Newest items at the bottom of each section.
 ## Repository
 
 - `vic2026/` is its own git repo. The enclosing `Documents/code` repo has no commits and is unrelated.
+
+## Decisions (user, 2026-12-03, after Phase 0 report)
+
+1. **2PP where the 2026 2CP is not ALP v Coalition → N/A.** No arrow in 2PP mode. Primary-swing mode still works.
+   No estimates anywhere. There is no statewide 2026 2PP, because the VEC has not published one.
+2. **Default metric stays 2PP**, as specified. The empty state must make clear why 41 seats show no arrows.
+3. **EVC baseline = the district's combined 2022 early vote.** Each 2026 EVC row (own- or out-of-district) is compared
+   with the 2022 early votes for the same district: all itemised EVCs + "Other Early Votes" for primaries, and the
+   2CP "Early votes" row for 2PP. Where a 2026 EVC is at the same venue/address as a 2022 EVC, the venue match is used
+   instead. These are labelled "vs 2022 early votes in district" in the UI and `match_method = district_early`.
+4. **Coordinates:** reuse VEC 2022 lat/long where the venue/address matches. Geocode the rest with Vicmap Address (WFS,
+   CC BY 4.0). `data/raw/geocode/manual_overrides.csv` wins over both.
