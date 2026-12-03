@@ -99,3 +99,22 @@ A running log. Newest items at the bottom of each section.
   votes for a neighbouring district. This is expected and the arrow is still drawn at the venue.
 - **LC regions layer** is dissolved from the simplified district layer (not the separate council file), so region
   and district borders coincide exactly. Regions are unions of districts in Victoria.
+
+## Phase 2–4 notes (site)
+
+- **Arrow length cap raised from 20 to 30 points.** At 20, 24% of booth 2PP arrows, 43% of Labor and 52% of One Nation
+  primary arrows were saturated (all drawn the same length). At 30, 2PP saturation is about 3%. One cap is used for every
+  metric so arrows stay comparable. The constants are in `src/lib/arrows.js`.
+- **Party palette** (ALP #E13940, LIB/COAL #1C4F9C, NAT #00704A, GRN #2BA388, ONP #E8741A) was checked with the dataviz
+  palette validator. It passes every gate in seat-bar order ALP>LIB>NAT>GRN>ONP; the 2PP pair passes CVD ΔE 18.4. No full
+  conventional 7-party palette can pass all-pairs CVD checks, so every chart and table also prints party names.
+  IND/OTH are neutral greys by design. Upper-house minor parties are grey and always named.
+- **Light theme only** for v1. The base map is a light style; a dark theme would need its own validated palette steps
+  and a dark base map.
+- **SvelteKit 3:** config lives in `vite.config.js` (`sveltekit({...})`); `$lib` is replaced by the `#lib/*` subpath
+  import declared in `package.json`. MapLibre 6's worker URL is not visible to Vite, so it is imported with `?url` and
+  registered with `setWorkerUrl`.
+- **Basemap:** OpenFreeMap "positron" (no API key). If it fails to load, the map falls back to a blank background with
+  boundaries.
+- Joint voting centres and out-of-district EVCs are drawn per (district, centre) row at the venue. When a district is
+  selected, other districts' arrows are dimmed.

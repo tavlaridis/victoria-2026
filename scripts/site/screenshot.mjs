@@ -21,7 +21,7 @@ for (const s of shots) {
   page.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
   await page.setViewport({ width: +(w || 1400), height: +(h || 900), deviceScaleFactor: 1 });
   await page.goto(url, { waitUntil: 'networkidle0', timeout: 60000 });
-  await new Promise((r) => setTimeout(r, 2500));
+  await new Promise((r) => setTimeout(r, +(process.env.SHOT_WAIT_MS || 2500)));
   await page.screenshot({ path: `${outDir}/${name}.png` });
   console.log(`${name}: ${url}${errors.length ? '\n  ' + errors.join('\n  ') : ''}`);
   await page.close();
